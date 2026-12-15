@@ -1,0 +1,2 @@
+# sota_real_llm_local_best
+支持本地部署的常见模型的当前sota
