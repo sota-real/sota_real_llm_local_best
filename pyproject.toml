@@ -1,0 +1,42 @@
+[project]
+name = "sota_real_llm_local_best"
+version = "0.1.0"
+description = "sota_real 系列 · 本地部署 LLM 服务评测台：固定题库 + 统一压测 + 按维度维护 SOTA 选型"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "wangxu", email = "geolifestudy@gmail.com" }]
+dependencies = [
+    "matplotlib>=3.11.2",
+    "openai>=3.66.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+sota-real-llm-local-best = "sota_real_llm_local_best.cli.main:main"
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["sota_real_llm_local_best*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

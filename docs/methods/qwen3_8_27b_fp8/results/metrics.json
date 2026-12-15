@@ -1,0 +1,42 @@
+{
+  "qa72": {
+    "method": "qwen3_8_27b_fp8",
+    "dataset": "qa72",
+    "metrics": {
+      "accuracy_non_thinking": 0.9028,
+      "accuracy_thinking": 0.9861,
+      "avg_latency_s_non_thinking": 0.107,
+      "avg_latency_s_thinking": 1.203,
+      "avg_completion_tokens_non_thinking": 3.0,
+      "avg_completion_tokens_thinking": 116.3,
+      "avg_reasoning_tokens_thinking": 111.4,
+      "n_questions": 72
+    },
+    "artifacts": {
+      "chart": "docs/figures/quality.png",
+      "detail": "REPORT.md"
+    },
+    "notes": "端到端单题耗时（思考模式的 completion_tokens 含推理 token）；规则判分，只看最终答案"
+  },
+  "serving_load": {
+    "method": "qwen3_8_27b_fp8",
+    "dataset": "serving_load",
+    "metrics": {
+      "output_tokens_per_s_conc1": 81.1,
+      "output_tokens_per_s_conc32": 995.6,
+      "req_per_s_conc32": 10.54,
+      "ttft_p95_s_conc32": 1.761,
+      "tpot_ms_conc32": 14.4,
+      "prefill_tokens_per_s_32k": 8771.0,
+      "ttft_s_32k": 2.31,
+      "weights_gib": 29.11,
+      "kv_pool_mtokens": 1.54,
+      "ctx_len": 262144
+    },
+    "artifacts": {
+      "throughput": "docs/figures/throughput.png",
+      "ttft": "docs/figures/ttft.png"
+    },
+    "notes": "固定 256 输出 tokens、非思考模式；prefill 用 ~20k prompt；权重 / KV 取自服务日志"
+  }
+}

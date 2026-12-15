@@ -1,0 +1,72 @@
+{"id": 1, "category": "数学推理", "question": "计算 2**3**2 的值（Python 幂运算，右结合）。只回答数字。", "answers": ["512"], "mode": "number"}
+{"id": 2, "category": "数学推理", "question": "17 除以 5 取余数，再把余数立方，结果是多少？只回答数字。", "answers": ["8"], "mode": "number"}
+{"id": 3, "category": "数学推理", "question": "一个两位数，十位数字比个位数字大 3，且能被 7 整除，这个数是多少？只回答数字。", "answers": ["63"], "mode": "number"}
+{"id": 4, "category": "数学推理", "question": "100 以内最大的质数是多少？只回答数字。", "answers": ["97"], "mode": "number"}
+{"id": 5, "category": "数学推理", "question": "一个立方体的表面积是 54 平方厘米，它的体积是多少立方厘米？只回答数字。", "answers": ["27"], "mode": "number"}
+{"id": 6, "category": "数学推理", "question": "一口井深 10 米，蜗牛白天向上爬 3 米，夜里下滑 2 米。它第几天能爬出井口？只回答数字。", "answers": ["8"], "mode": "number"}
+{"id": 7, "category": "数学推理", "question": "3 台机器 3 天生产 3 个零件，那么 9 台机器 9 天生产多少个零件？只回答数字。", "answers": ["27"], "mode": "number"}
+{"id": 8, "category": "数学推理", "question": "从 1 写到 100，数字 9 一共出现了多少次？只回答数字。", "answers": ["20"], "mode": "number"}
+{"id": 9, "category": "数学推理", "question": "计算 1/2 + 1/3 + 1/6 的结果。只回答数字。", "answers": ["1"], "mode": "number"}
+{"id": 10, "category": "数学推理", "question": "把 1 到 99 之间所有的奇数相加，和是多少？只回答数字。", "answers": ["2500"], "mode": "number"}
+{"id": 11, "category": "数学推理", "question": "某商品先涨价 20%，再打八折出售，最终价格相当于原价的百分之多少？只回答数字。", "answers": ["96"], "mode": "number"}
+{"id": 12, "category": "数学推理", "question": "一个数的 3 倍减去 7 等于 20，这个数是多少？只回答数字。", "answers": ["9"], "mode": "number"}
+{"id": 13, "category": "逻辑推理", "question": "2026 年 12 月 14 日是星期一，那么 2027 年 1 月 1 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。", "answers": ["星期五"], "mode": "contains"}
+{"id": 14, "category": "逻辑推理", "question": "所有 A 都是 B，有些 B 是 C。能否必然推出“有些 A 是 C”？只回答：能 或 不能。", "answers": ["不能"], "mode": "contains"}
+{"id": 15, "category": "逻辑推理", "question": "要保证至少有 2 个人出生在同一个月份，最少需要多少人？只回答数字。", "answers": ["13"], "mode": "number"}
+{"id": 16, "category": "逻辑推理", "question": "甲说“乙在说谎”，乙说“丙在说谎”，丙说“甲和乙都在说谎”。三个人中谁说真话？只回答：甲/乙/丙 之一。", "answers": ["乙"], "mode": "contains"}
+{"id": 17, "category": "逻辑推理", "question": "5 个人每两人握手一次，一共握手多少次？只回答数字。", "answers": ["10"], "mode": "number"}
+{"id": 18, "category": "逻辑推理", "question": "12 个球中有 1 个重量与众不同（不知偏轻还是偏重），用天平最少称几次一定能找出它？只回答数字。", "answers": ["3"], "mode": "number"}
+{"id": 19, "category": "逻辑推理", "question": "时钟正好 3 点整，时针与分针的夹角是多少度？只回答数字。", "answers": ["90"], "mode": "number"}
+{"id": 20, "category": "逻辑推理", "question": "同时抛两枚均匀硬币，至少出现一个正面的概率是多少？只回答数值（小数或分数）。", "answers": ["0.75", "3/4", "75%"], "mode": "contains"}
+{"id": 21, "category": "逻辑推理", "question": "所有数字位上的数字之和为 43 的最大五位数是多少？只回答数字。", "answers": ["99997"], "mode": "number"}
+{"id": 22, "category": "逻辑推理", "question": "2026 年 12 月 14 日是星期一，那么 2027 年 2 月 14 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。", "answers": ["星期日"], "mode": "contains"}
+{"id": 23, "category": "代码语义", "question": "Python 表达式 len([1, 2, 3] * 2) 的值是多少？只回答数字。", "answers": ["6"], "mode": "number"}
+{"id": 24, "category": "代码语义", "question": "Python 中执行 a = [1, 2, 3]; b = a; b.append(4) 之后，len(a) 是多少？只回答数字。", "answers": ["4"], "mode": "number"}
+{"id": 25, "category": "代码语义", "question": "Python 中 print(list(range(5))[-2]) 输出什么？只回答数字。", "answers": ["3"], "mode": "number"}
+{"id": 26, "category": "代码语义", "question": "Python 中 print('abcdef'[1:5:2]) 输出什么？只输出结果。", "answers": ["bd"], "mode": "contains"}
+{"id": 27, "category": "代码语义", "question": "Python 中 print(0.1 + 0.2 == 0.3) 输出什么？只回答 True 或 False。", "answers": ["false"], "mode": "contains"}
+{"id": 28, "category": "代码语义", "question": "斐波那契数列定义为 F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2)，F(10) 是多少？只回答数字。", "answers": ["55"], "mode": "number"}
+{"id": 29, "category": "代码语义", "question": "JavaScript 中 typeof NaN 的结果是什么？只回答结果。", "answers": ["number"], "mode": "contains"}
+{"id": 30, "category": "代码语义", "question": "SQL 中 SELECT COUNT(NULL) 返回什么？只回答数字。", "answers": ["0"], "mode": "number"}
+{"id": 31, "category": "代码语义", "question": "bash 中 echo $((7/2)) 输出什么？只回答数字。", "answers": ["3"], "mode": "number"}
+{"id": 32, "category": "代码语义", "question": "二进制 1101 与 1011 按位与的结果用十进制表示是多少？只回答数字。", "answers": ["9"], "mode": "number"}
+{"id": 33, "category": "事实细节", "question": "第一次世界大战爆发的年份是哪一年？只回答数字。", "answers": ["1914"], "mode": "number"}
+{"id": 34, "category": "事实细节", "question": "联合国安全理事会常任理事国有几个？只回答数字。", "answers": ["5"], "mode": "number"}
+{"id": 35, "category": "事实细节", "question": "元素周期表中原子序数为 26 的元素是什么？只回答元素名。", "answers": ["铁", "iron"], "mode": "contains"}
+{"id": 36, "category": "事实细节", "question": "图灵奖第一次颁发的年份是哪一年？只回答数字。", "answers": ["1966"], "mode": "number"}
+{"id": 37, "category": "事实细节", "question": "按面积计算，世界上最大的淡水湖是哪个？只回答湖名。", "answers": ["苏必利尔湖", "superior"], "mode": "contains"}
+{"id": 38, "category": "事实细节", "question": "HTTPS 协议默认使用的端口号是多少？只回答数字。", "answers": ["443"], "mode": "number"}
+{"id": 39, "category": "事实细节", "question": "一个 IPv4 地址由多少位二进制数组成？只回答数字。", "answers": ["32"], "mode": "number"}
+{"id": 40, "category": "事实细节", "question": "中国现行宪法（八二宪法）是哪一年通过的？只回答数字。", "answers": ["1982"], "mode": "number"}
+{"id": 41, "category": "指令遵循", "question": "面向正北方时，你的右手边是哪个方向？只回答：东/南/西/北 之一。", "answers": ["东"], "mode": "contains"}
+{"id": 42, "category": "指令遵循", "question": "把这句话里出现的所有数字相加：“我 3 点吃了 2 个苹果，又买了 5 个橘子。”只回答数字。", "answers": ["10"], "mode": "number"}
+{"id": 43, "category": "指令遵循", "question": "请把“天气”两个字倒序输出，只输出这两个字。", "answers": ["气天"], "mode": "contains"}
+{"id": 44, "category": "指令遵循", "question": "用英文只回答一个单词：太阳系中体积最大的行星是什么？", "answers": ["jupiter"], "mode": "contains"}
+{"id": 45, "category": "指令遵循", "question": "只回答“是”或“否”：0 是正数吗？", "answers": ["否"], "mode": "contains"}
+{"id": 46, "category": "指令遵循", "question": "下面这句话里有几个“的”字？只回答数字：“春天的花开的季节里，人们的心情都会变得很好。”", "answers": ["3"], "mode": "number"}
+{"id": 47, "category": "指令遵循", "question": "把字符串 VLLM 转成小写，只回答小写结果。", "answers": ["vllm"], "mode": "contains"}
+{"id": 48, "category": "指令遵循", "question": "把 3.7 四舍五入到整数，只回答数字。", "answers": ["4"], "mode": "number"}
+{"id": 49, "category": "数学推理", "question": "计算 7! ÷ 5! 的值，只回答数字。", "answers": ["42"], "mode": "number"}
+{"id": 50, "category": "数学推理", "question": "一个长方形周长是 20，长比宽多 2，它的面积是多少？只回答数字。", "answers": ["24"], "mode": "number"}
+{"id": 51, "category": "数学推理", "question": "定义运算 a⊕b = a² - b²，那么 9⊕7 等于多少？只回答数字。", "answers": ["32"], "mode": "number"}
+{"id": 52, "category": "数学推理", "question": "一个数加上它自己的四分之一等于 25，这个数是多少？只回答数字。", "answers": ["20"], "mode": "number"}
+{"id": 53, "category": "数学推理", "question": "1 到 100（含）之间，能被 3 或 5 整除的整数有多少个？只回答数字。", "answers": ["47"], "mode": "number"}
+{"id": 54, "category": "数学推理", "question": "把 0.375 化成最简分数，分母是多少？只回答数字。", "answers": ["8"], "mode": "number"}
+{"id": 55, "category": "数学推理", "question": "边长为 6 的等边三角形面积是多少（√3 取 1.732，保留一位小数）？只回答数字。", "answers": ["15.6"], "mode": "number"}
+{"id": 56, "category": "数学推理", "question": "三个连续偶数之和是 42，其中最大的一个是多少？只回答数字。", "answers": ["16"], "mode": "number"}
+{"id": 57, "category": "逻辑推理", "question": "袋子里有红球和蓝球若干，至少取出几个球才能保证其中有 2 个同色？只回答数字。", "answers": ["3"], "mode": "number"}
+{"id": 58, "category": "逻辑推理", "question": "甲每 3 天值一次班，乙每 4 天值一次班，今天两人同时值班，至少再过多少天又同时值班？只回答数字。", "answers": ["12"], "mode": "number"}
+{"id": 59, "category": "逻辑推理", "question": "一个家庭有两个孩子，已知至少有一个是男孩，那么两个都是男孩的概率是多少？只回答分数（如 1/3）。", "answers": ["1/3"], "mode": "contains"}
+{"id": 60, "category": "逻辑推理", "question": "三个盒子分别装苹果、橘子和混合水果，标签全部贴错。最少打开几个盒子就能确定每个盒子装的是什么？只回答数字。", "answers": ["1"], "mode": "number"}
+{"id": 61, "category": "逻辑推理", "question": "数列 1, 1, 2, 3, 5, 8, 13... 的第 12 项是多少？只回答数字。", "answers": ["144"], "mode": "number"}
+{"id": 62, "category": "逻辑推理", "question": "5 个人排成一排，甲必须站在最左端或最右端，共有多少种排法？只回答数字。", "answers": ["48"], "mode": "number"}
+{"id": 63, "category": "逻辑推理", "question": "对任意凸多面体，顶点数 + 面数 - 棱数 等于多少？只回答数字。", "answers": ["2"], "mode": "number"}
+{"id": 64, "category": "逻辑推理", "question": "已知命题 P→Q 为真，且 Q 为假，那么 P 一定是真还是假？只回答：真 或 假。", "answers": ["假"], "mode": "contains"}
+{"id": 65, "category": "代码语义", "question": "Python 中 print([i*i for i in range(4)][-1]) 输出什么？只回答数字。", "answers": ["9"], "mode": "number"}
+{"id": 66, "category": "代码语义", "question": "Python 中 print(len(set([1, 1, 2, 3, 3]))) 输出什么？只回答数字。", "answers": ["3"], "mode": "number"}
+{"id": 67, "category": "代码语义", "question": "Python 中 print('3' + '4') 输出什么？只输出结果。", "answers": ["34"], "mode": "contains"}
+{"id": 68, "category": "代码语义", "question": "Python 中 d = {'a': 1}; d.setdefault('b', 2); print(len(d)) 输出什么？只回答数字。", "answers": ["2"], "mode": "number"}
+{"id": 69, "category": "事实细节", "question": "ASCII 编码中大写字母 A 的十进制值是多少？只回答数字。", "answers": ["65"], "mode": "number"}
+{"id": 70, "category": "事实细节", "question": "非闰年的第 100 天落在几月？只回答月份数字。", "answers": ["4"], "mode": "number"}
+{"id": 71, "category": "事实细节", "question": "联合国成立的年份是哪一年？只回答数字。", "answers": ["1945"], "mode": "number"}
+{"id": 72, "category": "事实细节", "question": "一个 IPv6 地址由多少位二进制数组成？只回答数字。", "answers": ["128"], "mode": "number"}

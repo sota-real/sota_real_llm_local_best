@@ -1,0 +1,13 @@
+{
+  "dataset": "qa72",
+  "items": [
+    {
+      "id": "qa_set",
+      "url": "",
+      "path": "raw/qa_set.jsonl",
+      "bytes": 13078,
+      "sha256": "06684f72c362c979bb968bd42a440d64e8379bb023e929b542a2525e871d457a",
+      "license": "项目自建（随仓库分发，可自由改写）"
+    }
+  ]
+}

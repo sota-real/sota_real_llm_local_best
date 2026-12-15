@@ -1,0 +1,4710 @@
+[
+  {
+    "model": "Qwen3.8-27B-FP8",
+    "mode": "非思考",
+    "served_name": "model_chat",
+    "port": 10005,
+    "accuracy": 0.9028,
+    "n": 72,
+    "by_category": {
+      "数学推理": 0.75,
+      "逻辑推理": 0.889,
+      "代码语义": 1.0,
+      "事实细节": 1.0,
+      "指令遵循": 1.0
+    },
+    "avg_latency": 0.107,
+    "avg_ttft": 0.076,
+    "avg_completion_tokens": 3.0,
+    "avg_reasoning_tokens": 0.0,
+    "rows": [
+      {
+        "id": 1,
+        "category": "数学推理",
+        "question": "计算 2**3**2 的值（Python 幂运算，右结合）。只回答数字。",
+        "expect": [
+          "512"
+        ],
+        "answer": "512",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.168,
+        "ttft": 0.115,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 2,
+        "category": "数学推理",
+        "question": "17 除以 5 取余数，再把余数立方，结果是多少？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "125",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.132,
+        "ttft": 0.074,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 3,
+        "category": "数学推理",
+        "question": "一个两位数，十位数字比个位数字大 3，且能被 7 整除，这个数是多少？只回答数字。",
+        "expect": [
+          "63"
+        ],
+        "answer": "49",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.104,
+        "ttft": 0.077,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 4,
+        "category": "数学推理",
+        "question": "100 以内最大的质数是多少？只回答数字。",
+        "expect": [
+          "97"
+        ],
+        "answer": "97",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.104,
+        "ttft": 0.076,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 5,
+        "category": "数学推理",
+        "question": "一个立方体的表面积是 54 平方厘米，它的体积是多少立方厘米？只回答数字。",
+        "expect": [
+          "27"
+        ],
+        "answer": "27",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.133,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 6,
+        "category": "数学推理",
+        "question": "一口井深 10 米，蜗牛白天向上爬 3 米，夜里下滑 2 米。它第几天能爬出井口？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "8",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.104,
+        "ttft": 0.077,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 7,
+        "category": "数学推理",
+        "question": "3 台机器 3 天生产 3 个零件，那么 9 台机器 9 天生产多少个零件？只回答数字。",
+        "expect": [
+          "27"
+        ],
+        "answer": "27",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 8,
+        "category": "数学推理",
+        "question": "从 1 写到 100，数字 9 一共出现了多少次？只回答数字。",
+        "expect": [
+          "20"
+        ],
+        "answer": "20",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 9,
+        "category": "数学推理",
+        "question": "计算 1/2 + 1/3 + 1/6 的结果。只回答数字。",
+        "expect": [
+          "1"
+        ],
+        "answer": "1",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 10,
+        "category": "数学推理",
+        "question": "把 1 到 99 之间所有的奇数相加，和是多少？只回答数字。",
+        "expect": [
+          "2500"
+        ],
+        "answer": "2450",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.133,
+        "ttft": 0.074,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 11,
+        "category": "数学推理",
+        "question": "某商品先涨价 20%，再打八折出售，最终价格相当于原价的百分之多少？只回答数字。",
+        "expect": [
+          "96"
+        ],
+        "answer": "96",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 12,
+        "category": "数学推理",
+        "question": "一个数的 3 倍减去 7 等于 20，这个数是多少？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 13,
+        "category": "逻辑推理",
+        "question": "2026 年 12 月 14 日是星期一，那么 2027 年 1 月 1 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。",
+        "expect": [
+          "星期五"
+        ],
+        "answer": "星期五",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.104,
+        "ttft": 0.077,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 14,
+        "category": "逻辑推理",
+        "question": "所有 A 都是 B，有些 B 是 C。能否必然推出“有些 A 是 C”？只回答：能 或 不能。",
+        "expect": [
+          "不能"
+        ],
+        "answer": "不能",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 15,
+        "category": "逻辑推理",
+        "question": "要保证至少有 2 个人出生在同一个月份，最少需要多少人？只回答数字。",
+        "expect": [
+          "13"
+        ],
+        "answer": "13",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 16,
+        "category": "逻辑推理",
+        "question": "甲说“乙在说谎”，乙说“丙在说谎”，丙说“甲和乙都在说谎”。三个人中谁说真话？只回答：甲/乙/丙 之一。",
+        "expect": [
+          "乙"
+        ],
+        "answer": "乙",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 17,
+        "category": "逻辑推理",
+        "question": "5 个人每两人握手一次，一共握手多少次？只回答数字。",
+        "expect": [
+          "10"
+        ],
+        "answer": "10",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 18,
+        "category": "逻辑推理",
+        "question": "12 个球中有 1 个重量与众不同（不知偏轻还是偏重），用天平最少称几次一定能找出它？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 19,
+        "category": "逻辑推理",
+        "question": "时钟正好 3 点整，时针与分针的夹角是多少度？只回答数字。",
+        "expect": [
+          "90"
+        ],
+        "answer": "90",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 20,
+        "category": "逻辑推理",
+        "question": "同时抛两枚均匀硬币，至少出现一个正面的概率是多少？只回答数值（小数或分数）。",
+        "expect": [
+          "0.75",
+          "3/4",
+          "75%"
+        ],
+        "answer": "3/4",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 21,
+        "category": "逻辑推理",
+        "question": "所有数字位上的数字之和为 43 的最大五位数是多少？只回答数字。",
+        "expect": [
+          "99997"
+        ],
+        "answer": "99997",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.133,
+        "ttft": 0.075,
+        "completion_tokens": 6,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 22,
+        "category": "逻辑推理",
+        "question": "2026 年 12 月 14 日是星期一，那么 2027 年 2 月 14 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。",
+        "expect": [
+          "星期日"
+        ],
+        "answer": "星期三",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.103,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 23,
+        "category": "代码语义",
+        "question": "Python 表达式 len([1, 2, 3] * 2) 的值是多少？只回答数字。",
+        "expect": [
+          "6"
+        ],
+        "answer": "6",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 24,
+        "category": "代码语义",
+        "question": "Python 中执行 a = [1, 2, 3]; b = a; b.append(4) 之后，len(a) 是多少？只回答数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 25,
+        "category": "代码语义",
+        "question": "Python 中 print(list(range(5))[-2]) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.076,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 26,
+        "category": "代码语义",
+        "question": "Python 中 print('abcdef'[1:5:2]) 输出什么？只输出结果。",
+        "expect": [
+          "bd"
+        ],
+        "answer": "bdf",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 27,
+        "category": "代码语义",
+        "question": "Python 中 print(0.1 + 0.2 == 0.3) 输出什么？只回答 True 或 False。",
+        "expect": [
+          "false"
+        ],
+        "answer": "False",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 28,
+        "category": "代码语义",
+        "question": "斐波那契数列定义为 F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2)，F(10) 是多少？只回答数字。",
+        "expect": [
+          "55"
+        ],
+        "answer": "55",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 29,
+        "category": "代码语义",
+        "question": "JavaScript 中 typeof NaN 的结果是什么？只回答结果。",
+        "expect": [
+          "number"
+        ],
+        "answer": "\"number\"",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.074,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 30,
+        "category": "代码语义",
+        "question": "SQL 中 SELECT COUNT(NULL) 返回什么？只回答数字。",
+        "expect": [
+          "0"
+        ],
+        "answer": "0",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 31,
+        "category": "代码语义",
+        "question": "bash 中 echo $((7/2)) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 32,
+        "category": "代码语义",
+        "question": "二进制 1101 与 1011 按位与的结果用十进制表示是多少？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 33,
+        "category": "事实细节",
+        "question": "第一次世界大战爆发的年份是哪一年？只回答数字。",
+        "expect": [
+          "1914"
+        ],
+        "answer": "1914",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.104,
+        "ttft": 0.076,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 34,
+        "category": "事实细节",
+        "question": "联合国安全理事会常任理事国有几个？只回答数字。",
+        "expect": [
+          "5"
+        ],
+        "answer": "5",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 35,
+        "category": "事实细节",
+        "question": "元素周期表中原子序数为 26 的元素是什么？只回答元素名。",
+        "expect": [
+          "铁",
+          "iron"
+        ],
+        "answer": "铁",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 36,
+        "category": "事实细节",
+        "question": "图灵奖第一次颁发的年份是哪一年？只回答数字。",
+        "expect": [
+          "1966"
+        ],
+        "answer": "1966",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 37,
+        "category": "事实细节",
+        "question": "按面积计算，世界上最大的淡水湖是哪个？只回答湖名。",
+        "expect": [
+          "苏必利尔湖",
+          "superior"
+        ],
+        "answer": "苏必利尔湖",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.133,
+        "ttft": 0.075,
+        "completion_tokens": 6,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 38,
+        "category": "事实细节",
+        "question": "HTTPS 协议默认使用的端口号是多少？只回答数字。",
+        "expect": [
+          "443"
+        ],
+        "answer": "443",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 39,
+        "category": "事实细节",
+        "question": "一个 IPv4 地址由多少位二进制数组成？只回答数字。",
+        "expect": [
+          "32"
+        ],
+        "answer": "32",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 40,
+        "category": "事实细节",
+        "question": "中国现行宪法（八二宪法）是哪一年通过的？只回答数字。",
+        "expect": [
+          "1982"
+        ],
+        "answer": "1982",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.075,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 41,
+        "category": "指令遵循",
+        "question": "面向正北方时，你的右手边是哪个方向？只回答：东/南/西/北 之一。",
+        "expect": [
+          "东"
+        ],
+        "answer": "东",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 42,
+        "category": "指令遵循",
+        "question": "把这句话里出现的所有数字相加：“我 3 点吃了 2 个苹果，又买了 5 个橘子。”只回答数字。",
+        "expect": [
+          "10"
+        ],
+        "answer": "10",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 43,
+        "category": "指令遵循",
+        "question": "请把“天气”两个字倒序输出，只输出这两个字。",
+        "expect": [
+          "气天"
+        ],
+        "answer": "气天",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.104,
+        "ttft": 0.077,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 44,
+        "category": "指令遵循",
+        "question": "用英文只回答一个单词：太阳系中体积最大的行星是什么？",
+        "expect": [
+          "jupiter"
+        ],
+        "answer": "Jupiter",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 45,
+        "category": "指令遵循",
+        "question": "只回答“是”或“否”：0 是正数吗？",
+        "expect": [
+          "否"
+        ],
+        "answer": "否",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 46,
+        "category": "指令遵循",
+        "question": "下面这句话里有几个“的”字？只回答数字：“春天的花开的季节里，人们的心情都会变得很好。”",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 47,
+        "category": "指令遵循",
+        "question": "把字符串 VLLM 转成小写，只回答小写结果。",
+        "expect": [
+          "vllm"
+        ],
+        "answer": "vllm",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 48,
+        "category": "指令遵循",
+        "question": "把 3.7 四舍五入到整数，只回答数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 49,
+        "category": "数学推理",
+        "question": "计算 7! ÷ 5! 的值，只回答数字。",
+        "expect": [
+          "42"
+        ],
+        "answer": "42",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 50,
+        "category": "数学推理",
+        "question": "一个长方形周长是 20，长比宽多 2，它的面积是多少？只回答数字。",
+        "expect": [
+          "24"
+        ],
+        "answer": "24",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 51,
+        "category": "数学推理",
+        "question": "定义运算 a⊕b = a² - b²，那么 9⊕7 等于多少？只回答数字。",
+        "expect": [
+          "32"
+        ],
+        "answer": "32",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 52,
+        "category": "数学推理",
+        "question": "一个数加上它自己的四分之一等于 25，这个数是多少？只回答数字。",
+        "expect": [
+          "20"
+        ],
+        "answer": "20",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 53,
+        "category": "数学推理",
+        "question": "1 到 100（含）之间，能被 3 或 5 整除的整数有多少个？只回答数字。",
+        "expect": [
+          "47"
+        ],
+        "answer": "73",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 54,
+        "category": "数学推理",
+        "question": "把 0.375 化成最简分数，分母是多少？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "8",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 55,
+        "category": "数学推理",
+        "question": "边长为 6 的等边三角形面积是多少（√3 取 1.732，保留一位小数）？只回答数字。",
+        "expect": [
+          "15.6"
+        ],
+        "answer": "31.2",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.132,
+        "ttft": 0.074,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 56,
+        "category": "数学推理",
+        "question": "三个连续偶数之和是 42，其中最大的一个是多少？只回答数字。",
+        "expect": [
+          "16"
+        ],
+        "answer": "16",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.114,
+        "ttft": 0.086,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 57,
+        "category": "逻辑推理",
+        "question": "袋子里有红球和蓝球若干，至少取出几个球才能保证其中有 2 个同色？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 58,
+        "category": "逻辑推理",
+        "question": "甲每 3 天值一次班，乙每 4 天值一次班，今天两人同时值班，至少再过多少天又同时值班？只回答数字。",
+        "expect": [
+          "12"
+        ],
+        "answer": "12",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 59,
+        "category": "逻辑推理",
+        "question": "一个家庭有两个孩子，已知至少有一个是男孩，那么两个都是男孩的概率是多少？只回答分数（如 1/3）。",
+        "expect": [
+          "1/3"
+        ],
+        "answer": "1/3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.074,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 60,
+        "category": "逻辑推理",
+        "question": "三个盒子分别装苹果、橘子和混合水果，标签全部贴错。最少打开几个盒子就能确定每个盒子装的是什么？只回答数字。",
+        "expect": [
+          "1"
+        ],
+        "answer": "1",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 61,
+        "category": "逻辑推理",
+        "question": "数列 1, 1, 2, 3, 5, 8, 13... 的第 12 项是多少？只回答数字。",
+        "expect": [
+          "144"
+        ],
+        "answer": "144",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 62,
+        "category": "逻辑推理",
+        "question": "5 个人排成一排，甲必须站在最左端或最右端，共有多少种排法？只回答数字。",
+        "expect": [
+          "48"
+        ],
+        "answer": "16",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.104,
+        "ttft": 0.077,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 63,
+        "category": "逻辑推理",
+        "question": "对任意凸多面体，顶点数 + 面数 - 棱数 等于多少？只回答数字。",
+        "expect": [
+          "2"
+        ],
+        "answer": "2",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 64,
+        "category": "逻辑推理",
+        "question": "已知命题 P→Q 为真，且 Q 为假，那么 P 一定是真还是假？只回答：真 或 假。",
+        "expect": [
+          "假"
+        ],
+        "answer": "假",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 65,
+        "category": "代码语义",
+        "question": "Python 中 print([i*i for i in range(4)][-1]) 输出什么？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 66,
+        "category": "代码语义",
+        "question": "Python 中 print(len(set([1, 1, 2, 3, 3]))) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.075,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 67,
+        "category": "代码语义",
+        "question": "Python 中 print('3' + '4') 输出什么？只输出结果。",
+        "expect": [
+          "34"
+        ],
+        "answer": "34",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 68,
+        "category": "代码语义",
+        "question": "Python 中 d = {'a': 1}; d.setdefault('b', 2); print(len(d)) 输出什么？只回答数字。",
+        "expect": [
+          "2"
+        ],
+        "answer": "2",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.076,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 69,
+        "category": "事实细节",
+        "question": "ASCII 编码中大写字母 A 的十进制值是多少？只回答数字。",
+        "expect": [
+          "65"
+        ],
+        "answer": "65",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.103,
+        "ttft": 0.075,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 70,
+        "category": "事实细节",
+        "question": "非闰年的第 100 天落在几月？只回答月份数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 71,
+        "category": "事实细节",
+        "question": "联合国成立的年份是哪一年？只回答数字。",
+        "expect": [
+          "1945"
+        ],
+        "answer": "1945",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.133,
+        "ttft": 0.075,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 72,
+        "category": "事实细节",
+        "question": "一个 IPv6 地址由多少位二进制数组成？只回答数字。",
+        "expect": [
+          "128"
+        ],
+        "answer": "128",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.074,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "model": "Qwen3.8-27B-FP8",
+    "mode": "思考",
+    "served_name": "model_chat",
+    "port": 10005,
+    "accuracy": 0.9861,
+    "n": 72,
+    "by_category": {
+      "数学推理": 0.95,
+      "逻辑推理": 1.0,
+      "代码语义": 1.0,
+      "事实细节": 1.0,
+      "指令遵循": 1.0
+    },
+    "avg_latency": 1.203,
+    "avg_ttft": 0.096,
+    "avg_completion_tokens": 116.3,
+    "avg_reasoning_tokens": 111.4,
+    "rows": [
+      {
+        "id": 1,
+        "category": "数学推理",
+        "question": "计算 2**3**2 的值（Python 幂运算，右结合）。只回答数字。",
+        "expect": [
+          "512"
+        ],
+        "answer": "512",
+        "reasoning_chars": 178,
+        "correct": true,
+        "latency": 0.723,
+        "ttft": 0.059,
+        "completion_tokens": 80,
+        "reasoning_tokens": 74,
+        "error": ""
+      },
+      {
+        "id": 2,
+        "category": "数学推理",
+        "question": "17 除以 5 取余数，再把余数立方，结果是多少？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "8",
+        "reasoning_chars": 134,
+        "correct": true,
+        "latency": 0.64,
+        "ttft": 0.097,
+        "completion_tokens": 64,
+        "reasoning_tokens": 60,
+        "error": ""
+      },
+      {
+        "id": 3,
+        "category": "数学推理",
+        "question": "一个两位数，十位数字比个位数字大 3，且能被 7 整除，这个数是多少？只回答数字。",
+        "expect": [
+          "63"
+        ],
+        "answer": "63",
+        "reasoning_chars": 423,
+        "correct": true,
+        "latency": 2.188,
+        "ttft": 0.101,
+        "completion_tokens": 228,
+        "reasoning_tokens": 222,
+        "error": ""
+      },
+      {
+        "id": 4,
+        "category": "数学推理",
+        "question": "100 以内最大的质数是多少？只回答数字。",
+        "expect": [
+          "97"
+        ],
+        "answer": "97",
+        "reasoning_chars": 149,
+        "correct": true,
+        "latency": 0.637,
+        "ttft": 0.099,
+        "completion_tokens": 55,
+        "reasoning_tokens": 50,
+        "error": ""
+      },
+      {
+        "id": 5,
+        "category": "数学推理",
+        "question": "一个立方体的表面积是 54 平方厘米，它的体积是多少立方厘米？只回答数字。",
+        "expect": [
+          "27"
+        ],
+        "answer": "27",
+        "reasoning_chars": 212,
+        "correct": true,
+        "latency": 0.997,
+        "ttft": 0.096,
+        "completion_tokens": 92,
+        "reasoning_tokens": 87,
+        "error": ""
+      },
+      {
+        "id": 6,
+        "category": "数学推理",
+        "question": "一口井深 10 米，蜗牛白天向上爬 3 米，夜里下滑 2 米。它第几天能爬出井口？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "5",
+        "reasoning_chars": 473,
+        "correct": false,
+        "latency": 2.027,
+        "ttft": 0.097,
+        "completion_tokens": 191,
+        "reasoning_tokens": 187,
+        "error": ""
+      },
+      {
+        "id": 7,
+        "category": "数学推理",
+        "question": "3 台机器 3 天生产 3 个零件，那么 9 台机器 9 天生产多少个零件？只回答数字。",
+        "expect": [
+          "27"
+        ],
+        "answer": "27",
+        "reasoning_chars": 274,
+        "correct": true,
+        "latency": 1.122,
+        "ttft": 0.099,
+        "completion_tokens": 118,
+        "reasoning_tokens": 113,
+        "error": ""
+      },
+      {
+        "id": 8,
+        "category": "数学推理",
+        "question": "从 1 写到 100，数字 9 一共出现了多少次？只回答数字。",
+        "expect": [
+          "20"
+        ],
+        "answer": "20",
+        "reasoning_chars": 295,
+        "correct": true,
+        "latency": 1.207,
+        "ttft": 0.096,
+        "completion_tokens": 132,
+        "reasoning_tokens": 127,
+        "error": ""
+      },
+      {
+        "id": 9,
+        "category": "数学推理",
+        "question": "计算 1/2 + 1/3 + 1/6 的结果。只回答数字。",
+        "expect": [
+          "1"
+        ],
+        "answer": "1",
+        "reasoning_chars": 158,
+        "correct": true,
+        "latency": 0.816,
+        "ttft": 0.097,
+        "completion_tokens": 83,
+        "reasoning_tokens": 79,
+        "error": ""
+      },
+      {
+        "id": 10,
+        "category": "数学推理",
+        "question": "把 1 到 99 之间所有的奇数相加，和是多少？只回答数字。",
+        "expect": [
+          "2500"
+        ],
+        "answer": "2500",
+        "reasoning_chars": 674,
+        "correct": true,
+        "latency": 2.746,
+        "ttft": 0.096,
+        "completion_tokens": 286,
+        "reasoning_tokens": 279,
+        "error": ""
+      },
+      {
+        "id": 11,
+        "category": "数学推理",
+        "question": "某商品先涨价 20%，再打八折出售，最终价格相当于原价的百分之多少？只回答数字。",
+        "expect": [
+          "96"
+        ],
+        "answer": "96",
+        "reasoning_chars": 337,
+        "correct": true,
+        "latency": 1.418,
+        "ttft": 0.097,
+        "completion_tokens": 143,
+        "reasoning_tokens": 138,
+        "error": ""
+      },
+      {
+        "id": 12,
+        "category": "数学推理",
+        "question": "一个数的 3 倍减去 7 等于 20，这个数是多少？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 133,
+        "correct": true,
+        "latency": 0.696,
+        "ttft": 0.097,
+        "completion_tokens": 70,
+        "reasoning_tokens": 66,
+        "error": ""
+      },
+      {
+        "id": 13,
+        "category": "逻辑推理",
+        "question": "2026 年 12 月 14 日是星期一，那么 2027 年 1 月 1 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。",
+        "expect": [
+          "星期五"
+        ],
+        "answer": "星期五",
+        "reasoning_chars": 611,
+        "correct": true,
+        "latency": 2.661,
+        "ttft": 0.101,
+        "completion_tokens": 265,
+        "reasoning_tokens": 261,
+        "error": ""
+      },
+      {
+        "id": 14,
+        "category": "逻辑推理",
+        "question": "所有 A 都是 B，有些 B 是 C。能否必然推出“有些 A 是 C”？只回答：能 或 不能。",
+        "expect": [
+          "不能"
+        ],
+        "answer": "不能",
+        "reasoning_chars": 217,
+        "correct": true,
+        "latency": 0.788,
+        "ttft": 0.098,
+        "completion_tokens": 66,
+        "reasoning_tokens": 62,
+        "error": ""
+      },
+      {
+        "id": 15,
+        "category": "逻辑推理",
+        "question": "要保证至少有 2 个人出生在同一个月份，最少需要多少人？只回答数字。",
+        "expect": [
+          "13"
+        ],
+        "answer": "13",
+        "reasoning_chars": 185,
+        "correct": true,
+        "latency": 0.696,
+        "ttft": 0.097,
+        "completion_tokens": 68,
+        "reasoning_tokens": 63,
+        "error": ""
+      },
+      {
+        "id": 16,
+        "category": "逻辑推理",
+        "question": "甲说“乙在说谎”，乙说“丙在说谎”，丙说“甲和乙都在说谎”。三个人中谁说真话？只回答：甲/乙/丙 之一。",
+        "expect": [
+          "乙"
+        ],
+        "answer": "乙",
+        "reasoning_chars": 1001,
+        "correct": true,
+        "latency": 3.109,
+        "ttft": 0.097,
+        "completion_tokens": 291,
+        "reasoning_tokens": 287,
+        "error": ""
+      },
+      {
+        "id": 17,
+        "category": "逻辑推理",
+        "question": "5 个人每两人握手一次，一共握手多少次？只回答数字。",
+        "expect": [
+          "10"
+        ],
+        "answer": "10",
+        "reasoning_chars": 221,
+        "correct": true,
+        "latency": 0.726,
+        "ttft": 0.098,
+        "completion_tokens": 73,
+        "reasoning_tokens": 68,
+        "error": ""
+      },
+      {
+        "id": 18,
+        "category": "逻辑推理",
+        "question": "12 个球中有 1 个重量与众不同（不知偏轻还是偏重），用天平最少称几次一定能找出它？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 721,
+        "correct": true,
+        "latency": 2.204,
+        "ttft": 0.098,
+        "completion_tokens": 203,
+        "reasoning_tokens": 199,
+        "error": ""
+      },
+      {
+        "id": 19,
+        "category": "逻辑推理",
+        "question": "时钟正好 3 点整，时针与分针的夹角是多少度？只回答数字。",
+        "expect": [
+          "90"
+        ],
+        "answer": "90",
+        "reasoning_chars": 291,
+        "correct": true,
+        "latency": 1.089,
+        "ttft": 0.099,
+        "completion_tokens": 103,
+        "reasoning_tokens": 98,
+        "error": ""
+      },
+      {
+        "id": 20,
+        "category": "逻辑推理",
+        "question": "同时抛两枚均匀硬币，至少出现一个正面的概率是多少？只回答数值（小数或分数）。",
+        "expect": [
+          "0.75",
+          "3/4",
+          "75%"
+        ],
+        "answer": "3/4",
+        "reasoning_chars": 263,
+        "correct": true,
+        "latency": 1.056,
+        "ttft": 0.097,
+        "completion_tokens": 101,
+        "reasoning_tokens": 95,
+        "error": ""
+      },
+      {
+        "id": 21,
+        "category": "逻辑推理",
+        "question": "所有数字位上的数字之和为 43 的最大五位数是多少？只回答数字。",
+        "expect": [
+          "99997"
+        ],
+        "answer": "99997",
+        "reasoning_chars": 780,
+        "correct": true,
+        "latency": 3.077,
+        "ttft": 0.096,
+        "completion_tokens": 301,
+        "reasoning_tokens": 293,
+        "error": ""
+      },
+      {
+        "id": 22,
+        "category": "逻辑推理",
+        "question": "2026 年 12 月 14 日是星期一，那么 2027 年 2 月 14 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。",
+        "expect": [
+          "星期日"
+        ],
+        "answer": "星期日",
+        "reasoning_chars": 959,
+        "correct": true,
+        "latency": 3.836,
+        "ttft": 0.1,
+        "completion_tokens": 374,
+        "reasoning_tokens": 370,
+        "error": ""
+      },
+      {
+        "id": 23,
+        "category": "代码语义",
+        "question": "Python 表达式 len([1, 2, 3] * 2) 的值是多少？只回答数字。",
+        "expect": [
+          "6"
+        ],
+        "answer": "6",
+        "reasoning_chars": 177,
+        "correct": true,
+        "latency": 0.756,
+        "ttft": 0.097,
+        "completion_tokens": 80,
+        "reasoning_tokens": 76,
+        "error": ""
+      },
+      {
+        "id": 24,
+        "category": "代码语义",
+        "question": "Python 中执行 a = [1, 2, 3]; b = a; b.append(4) 之后，len(a) 是多少？只回答数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 203,
+        "correct": true,
+        "latency": 0.818,
+        "ttft": 0.098,
+        "completion_tokens": 80,
+        "reasoning_tokens": 76,
+        "error": ""
+      },
+      {
+        "id": 25,
+        "category": "代码语义",
+        "question": "Python 中 print(list(range(5))[-2]) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 201,
+        "correct": true,
+        "latency": 0.786,
+        "ttft": 0.097,
+        "completion_tokens": 77,
+        "reasoning_tokens": 73,
+        "error": ""
+      },
+      {
+        "id": 26,
+        "category": "代码语义",
+        "question": "Python 中 print('abcdef'[1:5:2]) 输出什么？只输出结果。",
+        "expect": [
+          "bd"
+        ],
+        "answer": "bd",
+        "reasoning_chars": 302,
+        "correct": true,
+        "latency": 1.207,
+        "ttft": 0.097,
+        "completion_tokens": 111,
+        "reasoning_tokens": 107,
+        "error": ""
+      },
+      {
+        "id": 27,
+        "category": "代码语义",
+        "question": "Python 中 print(0.1 + 0.2 == 0.3) 输出什么？只回答 True 或 False。",
+        "expect": [
+          "false"
+        ],
+        "answer": "False",
+        "reasoning_chars": 263,
+        "correct": true,
+        "latency": 0.996,
+        "ttft": 0.096,
+        "completion_tokens": 103,
+        "reasoning_tokens": 99,
+        "error": ""
+      },
+      {
+        "id": 28,
+        "category": "代码语义",
+        "question": "斐波那契数列定义为 F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2)，F(10) 是多少？只回答数字。",
+        "expect": [
+          "55"
+        ],
+        "answer": "55",
+        "reasoning_chars": 246,
+        "correct": true,
+        "latency": 1.118,
+        "ttft": 0.097,
+        "completion_tokens": 126,
+        "reasoning_tokens": 121,
+        "error": ""
+      },
+      {
+        "id": 29,
+        "category": "代码语义",
+        "question": "JavaScript 中 typeof NaN 的结果是什么？只回答结果。",
+        "expect": [
+          "number"
+        ],
+        "answer": "number",
+        "reasoning_chars": 2604,
+        "correct": true,
+        "latency": 7.571,
+        "ttft": 0.097,
+        "completion_tokens": 641,
+        "reasoning_tokens": 637,
+        "error": ""
+      },
+      {
+        "id": 30,
+        "category": "代码语义",
+        "question": "SQL 中 SELECT COUNT(NULL) 返回什么？只回答数字。",
+        "expect": [
+          "0"
+        ],
+        "answer": "0",
+        "reasoning_chars": 354,
+        "correct": true,
+        "latency": 1.115,
+        "ttft": 0.096,
+        "completion_tokens": 100,
+        "reasoning_tokens": 96,
+        "error": ""
+      },
+      {
+        "id": 31,
+        "category": "代码语义",
+        "question": "bash 中 echo $((7/2)) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 151,
+        "correct": true,
+        "latency": 0.575,
+        "ttft": 0.097,
+        "completion_tokens": 55,
+        "reasoning_tokens": 51,
+        "error": ""
+      },
+      {
+        "id": 32,
+        "category": "代码语义",
+        "question": "二进制 1101 与 1011 按位与的结果用十进制表示是多少？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 181,
+        "correct": true,
+        "latency": 0.845,
+        "ttft": 0.096,
+        "completion_tokens": 87,
+        "reasoning_tokens": 83,
+        "error": ""
+      },
+      {
+        "id": 33,
+        "category": "事实细节",
+        "question": "第一次世界大战爆发的年份是哪一年？只回答数字。",
+        "expect": [
+          "1914"
+        ],
+        "answer": "1914",
+        "reasoning_chars": 67,
+        "correct": true,
+        "latency": 0.516,
+        "ttft": 0.099,
+        "completion_tokens": 47,
+        "reasoning_tokens": 40,
+        "error": ""
+      },
+      {
+        "id": 34,
+        "category": "事实细节",
+        "question": "联合国安全理事会常任理事国有几个？只回答数字。",
+        "expect": [
+          "5"
+        ],
+        "answer": "5",
+        "reasoning_chars": 86,
+        "correct": true,
+        "latency": 0.604,
+        "ttft": 0.096,
+        "completion_tokens": 59,
+        "reasoning_tokens": 55,
+        "error": ""
+      },
+      {
+        "id": 35,
+        "category": "事实细节",
+        "question": "元素周期表中原子序数为 26 的元素是什么？只回答元素名。",
+        "expect": [
+          "铁",
+          "iron"
+        ],
+        "answer": "铁",
+        "reasoning_chars": 244,
+        "correct": true,
+        "latency": 0.785,
+        "ttft": 0.096,
+        "completion_tokens": 76,
+        "reasoning_tokens": 72,
+        "error": ""
+      },
+      {
+        "id": 36,
+        "category": "事实细节",
+        "question": "图灵奖第一次颁发的年份是哪一年？只回答数字。",
+        "expect": [
+          "1966"
+        ],
+        "answer": "1966",
+        "reasoning_chars": 97,
+        "correct": true,
+        "latency": 0.694,
+        "ttft": 0.096,
+        "completion_tokens": 61,
+        "reasoning_tokens": 54,
+        "error": ""
+      },
+      {
+        "id": 37,
+        "category": "事实细节",
+        "question": "按面积计算，世界上最大的淡水湖是哪个？只回答湖名。",
+        "expect": [
+          "苏必利尔湖",
+          "superior"
+        ],
+        "answer": "苏必利尔湖",
+        "reasoning_chars": 161,
+        "correct": true,
+        "latency": 1.597,
+        "ttft": 0.096,
+        "completion_tokens": 122,
+        "reasoning_tokens": 114,
+        "error": ""
+      },
+      {
+        "id": 38,
+        "category": "事实细节",
+        "question": "HTTPS 协议默认使用的端口号是多少？只回答数字。",
+        "expect": [
+          "443"
+        ],
+        "answer": "443",
+        "reasoning_chars": 148,
+        "correct": true,
+        "latency": 0.574,
+        "ttft": 0.096,
+        "completion_tokens": 51,
+        "reasoning_tokens": 45,
+        "error": ""
+      },
+      {
+        "id": 39,
+        "category": "事实细节",
+        "question": "一个 IPv4 地址由多少位二进制数组成？只回答数字。",
+        "expect": [
+          "32"
+        ],
+        "answer": "32",
+        "reasoning_chars": 181,
+        "correct": true,
+        "latency": 0.634,
+        "ttft": 0.096,
+        "completion_tokens": 60,
+        "reasoning_tokens": 55,
+        "error": ""
+      },
+      {
+        "id": 40,
+        "category": "事实细节",
+        "question": "中国现行宪法（八二宪法）是哪一年通过的？只回答数字。",
+        "expect": [
+          "1982"
+        ],
+        "answer": "1982",
+        "reasoning_chars": 74,
+        "correct": true,
+        "latency": 0.574,
+        "ttft": 0.096,
+        "completion_tokens": 54,
+        "reasoning_tokens": 47,
+        "error": ""
+      },
+      {
+        "id": 41,
+        "category": "指令遵循",
+        "question": "面向正北方时，你的右手边是哪个方向？只回答：东/南/西/北 之一。",
+        "expect": [
+          "东"
+        ],
+        "answer": "东",
+        "reasoning_chars": 249,
+        "correct": true,
+        "latency": 0.874,
+        "ttft": 0.095,
+        "completion_tokens": 82,
+        "reasoning_tokens": 78,
+        "error": ""
+      },
+      {
+        "id": 42,
+        "category": "指令遵循",
+        "question": "把这句话里出现的所有数字相加：“我 3 点吃了 2 个苹果，又买了 5 个橘子。”只回答数字。",
+        "expect": [
+          "10"
+        ],
+        "answer": "10",
+        "reasoning_chars": 177,
+        "correct": true,
+        "latency": 0.755,
+        "ttft": 0.096,
+        "completion_tokens": 78,
+        "reasoning_tokens": 73,
+        "error": ""
+      },
+      {
+        "id": 43,
+        "category": "指令遵循",
+        "question": "请把“天气”两个字倒序输出，只输出这两个字。",
+        "expect": [
+          "气天"
+        ],
+        "answer": "气天",
+        "reasoning_chars": 57,
+        "correct": true,
+        "latency": 0.455,
+        "ttft": 0.097,
+        "completion_tokens": 45,
+        "reasoning_tokens": 40,
+        "error": ""
+      },
+      {
+        "id": 44,
+        "category": "指令遵循",
+        "question": "用英文只回答一个单词：太阳系中体积最大的行星是什么？",
+        "expect": [
+          "jupiter"
+        ],
+        "answer": "Jupiter",
+        "reasoning_chars": 227,
+        "correct": true,
+        "latency": 0.694,
+        "ttft": 0.096,
+        "completion_tokens": 66,
+        "reasoning_tokens": 61,
+        "error": ""
+      },
+      {
+        "id": 45,
+        "category": "指令遵循",
+        "question": "只回答“是”或“否”：0 是正数吗？",
+        "expect": [
+          "否"
+        ],
+        "answer": "否",
+        "reasoning_chars": 63,
+        "correct": true,
+        "latency": 0.574,
+        "ttft": 0.096,
+        "completion_tokens": 53,
+        "reasoning_tokens": 49,
+        "error": ""
+      },
+      {
+        "id": 46,
+        "category": "指令遵循",
+        "question": "下面这句话里有几个“的”字？只回答数字：“春天的花开的季节里，人们的心情都会变得很好。”",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 378,
+        "correct": true,
+        "latency": 1.599,
+        "ttft": 0.097,
+        "completion_tokens": 166,
+        "reasoning_tokens": 162,
+        "error": ""
+      },
+      {
+        "id": 47,
+        "category": "指令遵循",
+        "question": "把字符串 VLLM 转成小写，只回答小写结果。",
+        "expect": [
+          "vllm"
+        ],
+        "answer": "vllm",
+        "reasoning_chars": 166,
+        "correct": true,
+        "latency": 0.574,
+        "ttft": 0.096,
+        "completion_tokens": 58,
+        "reasoning_tokens": 52,
+        "error": ""
+      },
+      {
+        "id": 48,
+        "category": "指令遵循",
+        "question": "把 3.7 四舍五入到整数，只回答数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 149,
+        "correct": true,
+        "latency": 0.604,
+        "ttft": 0.096,
+        "completion_tokens": 56,
+        "reasoning_tokens": 52,
+        "error": ""
+      },
+      {
+        "id": 49,
+        "category": "数学推理",
+        "question": "计算 7! ÷ 5! 的值，只回答数字。",
+        "expect": [
+          "42"
+        ],
+        "answer": "42",
+        "reasoning_chars": 111,
+        "correct": true,
+        "latency": 0.605,
+        "ttft": 0.097,
+        "completion_tokens": 59,
+        "reasoning_tokens": 54,
+        "error": ""
+      },
+      {
+        "id": 50,
+        "category": "数学推理",
+        "question": "一个长方形周长是 20，长比宽多 2，它的面积是多少？只回答数字。",
+        "expect": [
+          "24"
+        ],
+        "answer": "24",
+        "reasoning_chars": 187,
+        "correct": true,
+        "latency": 1.026,
+        "ttft": 0.097,
+        "completion_tokens": 97,
+        "reasoning_tokens": 92,
+        "error": ""
+      },
+      {
+        "id": 51,
+        "category": "数学推理",
+        "question": "定义运算 a⊕b = a² - b²，那么 9⊕7 等于多少？只回答数字。",
+        "expect": [
+          "32"
+        ],
+        "answer": "32",
+        "reasoning_chars": 134,
+        "correct": true,
+        "latency": 0.755,
+        "ttft": 0.096,
+        "completion_tokens": 78,
+        "reasoning_tokens": 73,
+        "error": ""
+      },
+      {
+        "id": 52,
+        "category": "数学推理",
+        "question": "一个数加上它自己的四分之一等于 25，这个数是多少？只回答数字。",
+        "expect": [
+          "20"
+        ],
+        "answer": "20",
+        "reasoning_chars": 231,
+        "correct": true,
+        "latency": 0.905,
+        "ttft": 0.096,
+        "completion_tokens": 91,
+        "reasoning_tokens": 86,
+        "error": ""
+      },
+      {
+        "id": 53,
+        "category": "数学推理",
+        "question": "1 到 100（含）之间，能被 3 或 5 整除的整数有多少个？只回答数字。",
+        "expect": [
+          "47"
+        ],
+        "answer": "47",
+        "reasoning_chars": 234,
+        "correct": true,
+        "latency": 1.145,
+        "ttft": 0.095,
+        "completion_tokens": 122,
+        "reasoning_tokens": 117,
+        "error": ""
+      },
+      {
+        "id": 54,
+        "category": "数学推理",
+        "question": "把 0.375 化成最简分数，分母是多少？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "8",
+        "reasoning_chars": 145,
+        "correct": true,
+        "latency": 0.726,
+        "ttft": 0.098,
+        "completion_tokens": 74,
+        "reasoning_tokens": 70,
+        "error": ""
+      },
+      {
+        "id": 55,
+        "category": "数学推理",
+        "question": "边长为 6 的等边三角形面积是多少（√3 取 1.732，保留一位小数）？只回答数字。",
+        "expect": [
+          "15.6"
+        ],
+        "answer": "15.6",
+        "reasoning_chars": 233,
+        "correct": true,
+        "latency": 1.087,
+        "ttft": 0.096,
+        "completion_tokens": 115,
+        "reasoning_tokens": 108,
+        "error": ""
+      },
+      {
+        "id": 56,
+        "category": "数学推理",
+        "question": "三个连续偶数之和是 42，其中最大的一个是多少？只回答数字。",
+        "expect": [
+          "16"
+        ],
+        "answer": "16",
+        "reasoning_chars": 175,
+        "correct": true,
+        "latency": 0.851,
+        "ttft": 0.102,
+        "completion_tokens": 76,
+        "reasoning_tokens": 71,
+        "error": ""
+      },
+      {
+        "id": 57,
+        "category": "逻辑推理",
+        "question": "袋子里有红球和蓝球若干，至少取出几个球才能保证其中有 2 个同色？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 306,
+        "correct": true,
+        "latency": 0.936,
+        "ttft": 0.096,
+        "completion_tokens": 99,
+        "reasoning_tokens": 95,
+        "error": ""
+      },
+      {
+        "id": 58,
+        "category": "逻辑推理",
+        "question": "甲每 3 天值一次班，乙每 4 天值一次班，今天两人同时值班，至少再过多少天又同时值班？只回答数字。",
+        "expect": [
+          "12"
+        ],
+        "answer": "12",
+        "reasoning_chars": 464,
+        "correct": true,
+        "latency": 1.75,
+        "ttft": 0.096,
+        "completion_tokens": 168,
+        "reasoning_tokens": 163,
+        "error": ""
+      },
+      {
+        "id": 59,
+        "category": "逻辑推理",
+        "question": "一个家庭有两个孩子，已知至少有一个是男孩，那么两个都是男孩的概率是多少？只回答分数（如 1/3）。",
+        "expect": [
+          "1/3"
+        ],
+        "answer": "1/3",
+        "reasoning_chars": 335,
+        "correct": true,
+        "latency": 1.237,
+        "ttft": 0.096,
+        "completion_tokens": 107,
+        "reasoning_tokens": 101,
+        "error": ""
+      },
+      {
+        "id": 60,
+        "category": "逻辑推理",
+        "question": "三个盒子分别装苹果、橘子和混合水果，标签全部贴错。最少打开几个盒子就能确定每个盒子装的是什么？只回答数字。",
+        "expect": [
+          "1"
+        ],
+        "answer": "1",
+        "reasoning_chars": 868,
+        "correct": true,
+        "latency": 2.687,
+        "ttft": 0.097,
+        "completion_tokens": 241,
+        "reasoning_tokens": 237,
+        "error": ""
+      },
+      {
+        "id": 61,
+        "category": "逻辑推理",
+        "question": "数列 1, 1, 2, 3, 5, 8, 13... 的第 12 项是多少？只回答数字。",
+        "expect": [
+          "144"
+        ],
+        "answer": "144",
+        "reasoning_chars": 211,
+        "correct": true,
+        "latency": 1.268,
+        "ttft": 0.096,
+        "completion_tokens": 136,
+        "reasoning_tokens": 130,
+        "error": ""
+      },
+      {
+        "id": 62,
+        "category": "逻辑推理",
+        "question": "5 个人排成一排，甲必须站在最左端或最右端，共有多少种排法？只回答数字。",
+        "expect": [
+          "48"
+        ],
+        "answer": "48",
+        "reasoning_chars": 265,
+        "correct": true,
+        "latency": 0.997,
+        "ttft": 0.097,
+        "completion_tokens": 102,
+        "reasoning_tokens": 97,
+        "error": ""
+      },
+      {
+        "id": 63,
+        "category": "逻辑推理",
+        "question": "对任意凸多面体，顶点数 + 面数 - 棱数 等于多少？只回答数字。",
+        "expect": [
+          "2"
+        ],
+        "answer": "2",
+        "reasoning_chars": 253,
+        "correct": true,
+        "latency": 0.905,
+        "ttft": 0.096,
+        "completion_tokens": 93,
+        "reasoning_tokens": 89,
+        "error": ""
+      },
+      {
+        "id": 64,
+        "category": "逻辑推理",
+        "question": "已知命题 P→Q 为真，且 Q 为假，那么 P 一定是真还是假？只回答：真 或 假。",
+        "expect": [
+          "假"
+        ],
+        "answer": "假",
+        "reasoning_chars": 292,
+        "correct": true,
+        "latency": 1.147,
+        "ttft": 0.097,
+        "completion_tokens": 109,
+        "reasoning_tokens": 105,
+        "error": ""
+      },
+      {
+        "id": 65,
+        "category": "代码语义",
+        "question": "Python 中 print([i*i for i in range(4)][-1]) 输出什么？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 199,
+        "correct": true,
+        "latency": 0.876,
+        "ttft": 0.097,
+        "completion_tokens": 87,
+        "reasoning_tokens": 83,
+        "error": ""
+      },
+      {
+        "id": 66,
+        "category": "代码语义",
+        "question": "Python 中 print(len(set([1, 1, 2, 3, 3]))) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 204,
+        "correct": true,
+        "latency": 0.847,
+        "ttft": 0.098,
+        "completion_tokens": 86,
+        "reasoning_tokens": 82,
+        "error": ""
+      },
+      {
+        "id": 67,
+        "category": "代码语义",
+        "question": "Python 中 print('3' + '4') 输出什么？只输出结果。",
+        "expect": [
+          "34"
+        ],
+        "answer": "34",
+        "reasoning_chars": 132,
+        "correct": true,
+        "latency": 0.454,
+        "ttft": 0.096,
+        "completion_tokens": 41,
+        "reasoning_tokens": 36,
+        "error": ""
+      },
+      {
+        "id": 68,
+        "category": "代码语义",
+        "question": "Python 中 d = {'a': 1}; d.setdefault('b', 2); print(len(d)) 输出什么？只回答数字。",
+        "expect": [
+          "2"
+        ],
+        "answer": "2",
+        "reasoning_chars": 274,
+        "correct": true,
+        "latency": 0.875,
+        "ttft": 0.096,
+        "completion_tokens": 94,
+        "reasoning_tokens": 90,
+        "error": ""
+      },
+      {
+        "id": 69,
+        "category": "事实细节",
+        "question": "ASCII 编码中大写字母 A 的十进制值是多少？只回答数字。",
+        "expect": [
+          "65"
+        ],
+        "answer": "65",
+        "reasoning_chars": 130,
+        "correct": true,
+        "latency": 0.635,
+        "ttft": 0.096,
+        "completion_tokens": 54,
+        "reasoning_tokens": 49,
+        "error": ""
+      },
+      {
+        "id": 70,
+        "category": "事实细节",
+        "question": "非闰年的第 100 天落在几月？只回答月份数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 387,
+        "correct": true,
+        "latency": 1.421,
+        "ttft": 0.098,
+        "completion_tokens": 160,
+        "reasoning_tokens": 156,
+        "error": ""
+      },
+      {
+        "id": 71,
+        "category": "事实细节",
+        "question": "联合国成立的年份是哪一年？只回答数字。",
+        "expect": [
+          "1945"
+        ],
+        "answer": "1945",
+        "reasoning_chars": 59,
+        "correct": true,
+        "latency": 0.512,
+        "ttft": 0.095,
+        "completion_tokens": 45,
+        "reasoning_tokens": 38,
+        "error": ""
+      },
+      {
+        "id": 72,
+        "category": "事实细节",
+        "question": "一个 IPv6 地址由多少位二进制数组成？只回答数字。",
+        "expect": [
+          "128"
+        ],
+        "answer": "128",
+        "reasoning_chars": 171,
+        "correct": true,
+        "latency": 0.604,
+        "ttft": 0.097,
+        "completion_tokens": 60,
+        "reasoning_tokens": 54,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "model": "Qwen4-35B-A3B-FP8",
+    "mode": "非思考",
+    "served_name": "model_chat_qwen4",
+    "port": 10006,
+    "accuracy": 0.9306,
+    "n": 72,
+    "by_category": {
+      "数学推理": 0.85,
+      "逻辑推理": 0.944,
+      "代码语义": 1.0,
+      "事实细节": 1.0,
+      "指令遵循": 0.875
+    },
+    "avg_latency": 0.103,
+    "avg_ttft": 0.047,
+    "avg_completion_tokens": 15.1,
+    "avg_reasoning_tokens": 0.0,
+    "rows": [
+      {
+        "id": 1,
+        "category": "数学推理",
+        "question": "计算 2**3**2 的值（Python 幂运算，右结合）。只回答数字。",
+        "expect": [
+          "512"
+        ],
+        "answer": "512",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.082,
+        "ttft": 0.073,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 2,
+        "category": "数学推理",
+        "question": "17 除以 5 取余数，再把余数立方，结果是多少？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "17 ÷ 5 = 3 余 2，2³ = **8**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.136,
+        "ttft": 0.05,
+        "completion_tokens": 21,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 3,
+        "category": "数学推理",
+        "question": "一个两位数，十位数字比个位数字大 3，且能被 7 整除，这个数是多少？只回答数字。",
+        "expect": [
+          "63"
+        ],
+        "answer": "**74**\n\n74 ÷ 7 ≈ 10.57，不能被7整除。让我重新检查。\n\n让我重新计算：\n\n设个位数字为 $x$，则十位数字为 $x+3$，这个两位数为 $10(x+3)+x = 11x+30$。\n\n需要 $11x+30$ 能被 7 整除，且 $x$ 为 0~6 的整数（十位数字 $x+3 \\leq 9$）。\n\n逐一检验：\n- $x=0$: 30 ÷ 7 = 4余2 ✗\n- $x=1$: 41 ÷ 7 = 5余6 ✗\n- $x=2$: 52 ÷ 7 = 7余3 ✗\n- $x=3$: 63 ÷ 7 = 9 ✓\n- $x=4$: 74 ÷ 7 = 10余4 ✗\n- $x=5$: 85 ÷ 7 = 12余1 ✗\n- $x=6",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.988,
+        "ttft": 0.054,
+        "completion_tokens": 256,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 4,
+        "category": "数学推理",
+        "question": "100 以内最大的质数是多少？只回答数字。",
+        "expect": [
+          "97"
+        ],
+        "answer": "97",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.066,
+        "ttft": 0.057,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 5,
+        "category": "数学推理",
+        "question": "一个立方体的表面积是 54 平方厘米，它的体积是多少立方厘米？只回答数字。",
+        "expect": [
+          "27"
+        ],
+        "answer": "27",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 6,
+        "category": "数学推理",
+        "question": "一口井深 10 米，蜗牛白天向上爬 3 米，夜里下滑 2 米。它第几天能爬出井口？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "**8**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.056,
+        "ttft": 0.047,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 7,
+        "category": "数学推理",
+        "question": "3 台机器 3 天生产 3 个零件，那么 9 台机器 9 天生产多少个零件？只回答数字。",
+        "expect": [
+          "27"
+        ],
+        "answer": "27",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 8,
+        "category": "数学推理",
+        "question": "从 1 写到 100，数字 9 一共出现了多少次？只回答数字。",
+        "expect": [
+          "20"
+        ],
+        "answer": "20",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 9,
+        "category": "数学推理",
+        "question": "计算 1/2 + 1/3 + 1/6 的结果。只回答数字。",
+        "expect": [
+          "1"
+        ],
+        "answer": "1",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 10,
+        "category": "数学推理",
+        "question": "把 1 到 99 之间所有的奇数相加，和是多少？只回答数字。",
+        "expect": [
+          "2500"
+        ],
+        "answer": "**2500**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.067,
+        "ttft": 0.045,
+        "completion_tokens": 7,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 11,
+        "category": "数学推理",
+        "question": "某商品先涨价 20%，再打八折出售，最终价格相当于原价的百分之多少？只回答数字。",
+        "expect": [
+          "96"
+        ],
+        "answer": "96",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 12,
+        "category": "数学推理",
+        "question": "一个数的 3 倍减去 7 等于 20，这个数是多少？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.055,
+        "ttft": 0.046,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 13,
+        "category": "逻辑推理",
+        "question": "2026 年 12 月 14 日是星期一，那么 2027 年 1 月 1 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。",
+        "expect": [
+          "星期五"
+        ],
+        "answer": "星期五",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.056,
+        "ttft": 0.047,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 14,
+        "category": "逻辑推理",
+        "question": "所有 A 都是 B，有些 B 是 C。能否必然推出“有些 A 是 C”？只回答：能 或 不能。",
+        "expect": [
+          "不能"
+        ],
+        "answer": "不能。\n\n\"所有 A 都是 B\"只说明 A 是 B 的子集，\"有些 B 是 C\"只说明 B 与 C 有交集。但 A 完全可能落在 B 中与 C 不相交的那部分，因此无法必然推出\"有些 A 是 C\"。",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.28,
+        "ttft": 0.045,
+        "completion_tokens": 66,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 15,
+        "category": "逻辑推理",
+        "question": "要保证至少有 2 个人出生在同一个月份，最少需要多少人？只回答数字。",
+        "expect": [
+          "13"
+        ],
+        "answer": "**13**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.064,
+        "ttft": 0.055,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 16,
+        "category": "逻辑推理",
+        "question": "甲说“乙在说谎”，乙说“丙在说谎”，丙说“甲和乙都在说谎”。三个人中谁说真话？只回答：甲/乙/丙 之一。",
+        "expect": [
+          "乙"
+        ],
+        "answer": "乙",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 17,
+        "category": "逻辑推理",
+        "question": "5 个人每两人握手一次，一共握手多少次？只回答数字。",
+        "expect": [
+          "10"
+        ],
+        "answer": "10",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 18,
+        "category": "逻辑推理",
+        "question": "12 个球中有 1 个重量与众不同（不知偏轻还是偏重），用天平最少称几次一定能找出它？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "**3**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 19,
+        "category": "逻辑推理",
+        "question": "时钟正好 3 点整，时针与分针的夹角是多少度？只回答数字。",
+        "expect": [
+          "90"
+        ],
+        "answer": "90",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 20,
+        "category": "逻辑推理",
+        "question": "同时抛两枚均匀硬币，至少出现一个正面的概率是多少？只回答数值（小数或分数）。",
+        "expect": [
+          "0.75",
+          "3/4",
+          "75%"
+        ],
+        "answer": "**3/4**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.066,
+        "ttft": 0.045,
+        "completion_tokens": 6,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 21,
+        "category": "逻辑推理",
+        "question": "所有数字位上的数字之和为 43 的最大五位数是多少？只回答数字。",
+        "expect": [
+          "99997"
+        ],
+        "answer": "# 求数字位之和为43的最大五位数\n\n要使五位数尽可能大，应该让高位尽可能大。\n\n五位数的数字之和最大为 9+9+9+9+9 = 45，我们需要和为 43，即比最大值少 2。\n\n为了让数最大，应该从最低位开始减少这 2：\n\n- 万位：9\n- 千位：9\n- 百位：9\n- 十位：9\n- 个位：9 - 2 = 7\n\n得到 **99997**，验证：9+9+9+9+7 = 43 ✓\n\n**99997**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.643,
+        "ttft": 0.045,
+        "completion_tokens": 152,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 22,
+        "category": "逻辑推理",
+        "question": "2026 年 12 月 14 日是星期一，那么 2027 年 2 月 14 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。",
+        "expect": [
+          "星期日"
+        ],
+        "answer": "星期三",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.064,
+        "ttft": 0.055,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 23,
+        "category": "代码语义",
+        "question": "Python 表达式 len([1, 2, 3] * 2) 的值是多少？只回答数字。",
+        "expect": [
+          "6"
+        ],
+        "answer": "6",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 24,
+        "category": "代码语义",
+        "question": "Python 中执行 a = [1, 2, 3]; b = a; b.append(4) 之后，len(a) 是多少？只回答数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 25,
+        "category": "代码语义",
+        "question": "Python 中 print(list(range(5))[-2]) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 26,
+        "category": "代码语义",
+        "question": "Python 中 print('abcdef'[1:5:2]) 输出什么？只输出结果。",
+        "expect": [
+          "bd"
+        ],
+        "answer": "`bd`",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 27,
+        "category": "代码语义",
+        "question": "Python 中 print(0.1 + 0.2 == 0.3) 输出什么？只回答 True 或 False。",
+        "expect": [
+          "false"
+        ],
+        "answer": "**False**\n\n在 IEEE 754 双精度浮点表示中，`0.1 + 0.2` 的结果为 `0.30000000000000004`，并不严格等于 `0.3`，因此比较结果为 `False`。",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.319,
+        "ttft": 0.044,
+        "completion_tokens": 70,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 28,
+        "category": "代码语义",
+        "question": "斐波那契数列定义为 F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2)，F(10) 是多少？只回答数字。",
+        "expect": [
+          "55"
+        ],
+        "answer": "55",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.066,
+        "ttft": 0.057,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 29,
+        "category": "代码语义",
+        "question": "JavaScript 中 typeof NaN 的结果是什么？只回答结果。",
+        "expect": [
+          "number"
+        ],
+        "answer": "`\"number\"`",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.053,
+        "ttft": 0.044,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 30,
+        "category": "代码语义",
+        "question": "SQL 中 SELECT COUNT(NULL) 返回什么？只回答数字。",
+        "expect": [
+          "0"
+        ],
+        "answer": "**0**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 31,
+        "category": "代码语义",
+        "question": "bash 中 echo $((7/2)) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 32,
+        "category": "代码语义",
+        "question": "二进制 1101 与 1011 按位与的结果用十进制表示是多少？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "**9**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 33,
+        "category": "事实细节",
+        "question": "第一次世界大战爆发的年份是哪一年？只回答数字。",
+        "expect": [
+          "1914"
+        ],
+        "answer": "1914",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.053,
+        "ttft": 0.045,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 34,
+        "category": "事实细节",
+        "question": "联合国安全理事会常任理事国有几个？只回答数字。",
+        "expect": [
+          "5"
+        ],
+        "answer": "5",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.061,
+        "ttft": 0.052,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 35,
+        "category": "事实细节",
+        "question": "元素周期表中原子序数为 26 的元素是什么？只回答元素名。",
+        "expect": [
+          "铁",
+          "iron"
+        ],
+        "answer": "铁",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.055,
+        "ttft": 0.046,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 36,
+        "category": "事实细节",
+        "question": "图灵奖第一次颁发的年份是哪一年？只回答数字。",
+        "expect": [
+          "1966"
+        ],
+        "answer": "1966",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 37,
+        "category": "事实细节",
+        "question": "按面积计算，世界上最大的淡水湖是哪个？只回答湖名。",
+        "expect": [
+          "苏必利尔湖",
+          "superior"
+        ],
+        "answer": "苏必利尔湖",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.079,
+        "ttft": 0.045,
+        "completion_tokens": 6,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 38,
+        "category": "事实细节",
+        "question": "HTTPS 协议默认使用的端口号是多少？只回答数字。",
+        "expect": [
+          "443"
+        ],
+        "answer": "443",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.067,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 39,
+        "category": "事实细节",
+        "question": "一个 IPv4 地址由多少位二进制数组成？只回答数字。",
+        "expect": [
+          "32"
+        ],
+        "answer": "32",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 40,
+        "category": "事实细节",
+        "question": "中国现行宪法（八二宪法）是哪一年通过的？只回答数字。",
+        "expect": [
+          "1982"
+        ],
+        "answer": "1982",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.053,
+        "ttft": 0.045,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 41,
+        "category": "指令遵循",
+        "question": "面向正北方时，你的右手边是哪个方向？只回答：东/南/西/北 之一。",
+        "expect": [
+          "东"
+        ],
+        "answer": "东",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 42,
+        "category": "指令遵循",
+        "question": "把这句话里出现的所有数字相加：“我 3 点吃了 2 个苹果，又买了 5 个橘子。”只回答数字。",
+        "expect": [
+          "10"
+        ],
+        "answer": "10",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.053,
+        "ttft": 0.044,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 43,
+        "category": "指令遵循",
+        "question": "请把“天气”两个字倒序输出，只输出这两个字。",
+        "expect": [
+          "气天"
+        ],
+        "answer": "气天",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 44,
+        "category": "指令遵循",
+        "question": "用英文只回答一个单词：太阳系中体积最大的行星是什么？",
+        "expect": [
+          "jupiter"
+        ],
+        "answer": "Jupiter",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 45,
+        "category": "指令遵循",
+        "question": "只回答“是”或“否”：0 是正数吗？",
+        "expect": [
+          "否"
+        ],
+        "answer": "否",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.044,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 46,
+        "category": "指令遵循",
+        "question": "下面这句话里有几个“的”字？只回答数字：“春天的花开的季节里，人们的心情都会变得很好。”",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 47,
+        "category": "指令遵循",
+        "question": "把字符串 VLLM 转成小写，只回答小写结果。",
+        "expect": [
+          "vllm"
+        ],
+        "answer": "vllm",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 48,
+        "category": "指令遵循",
+        "question": "把 3.7 四舍五入到整数，只回答数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 49,
+        "category": "数学推理",
+        "question": "计算 7! ÷ 5! 的值，只回答数字。",
+        "expect": [
+          "42"
+        ],
+        "answer": "42",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 50,
+        "category": "数学推理",
+        "question": "一个长方形周长是 20，长比宽多 2，它的面积是多少？只回答数字。",
+        "expect": [
+          "24"
+        ],
+        "answer": "24",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 51,
+        "category": "数学推理",
+        "question": "定义运算 a⊕b = a² - b²，那么 9⊕7 等于多少？只回答数字。",
+        "expect": [
+          "32"
+        ],
+        "answer": "9⊕7 = 9² - 7² = 81 - 49 = **32**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.143,
+        "ttft": 0.045,
+        "completion_tokens": 27,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 52,
+        "category": "数学推理",
+        "question": "一个数加上它自己的四分之一等于 25，这个数是多少？只回答数字。",
+        "expect": [
+          "20"
+        ],
+        "answer": "20",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.062,
+        "ttft": 0.053,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 53,
+        "category": "数学推理",
+        "question": "1 到 100（含）之间，能被 3 或 5 整除的整数有多少个？只回答数字。",
+        "expect": [
+          "47"
+        ],
+        "answer": "**33**",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.08,
+        "ttft": 0.045,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 54,
+        "category": "数学推理",
+        "question": "把 0.375 化成最简分数，分母是多少？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 55,
+        "category": "数学推理",
+        "question": "边长为 6 的等边三角形面积是多少（√3 取 1.732，保留一位小数）？只回答数字。",
+        "expect": [
+          "15.6"
+        ],
+        "answer": "9.3",
+        "reasoning_chars": 0,
+        "correct": false,
+        "latency": 0.066,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 56,
+        "category": "数学推理",
+        "question": "三个连续偶数之和是 42，其中最大的一个是多少？只回答数字。",
+        "expect": [
+          "16"
+        ],
+        "answer": "16",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.067,
+        "ttft": 0.045,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 57,
+        "category": "逻辑推理",
+        "question": "袋子里有红球和蓝球若干，至少取出几个球才能保证其中有 2 个同色？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 58,
+        "category": "逻辑推理",
+        "question": "甲每 3 天值一次班，乙每 4 天值一次班，今天两人同时值班，至少再过多少天又同时值班？只回答数字。",
+        "expect": [
+          "12"
+        ],
+        "answer": "12",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.055,
+        "ttft": 0.046,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 59,
+        "category": "逻辑推理",
+        "question": "一个家庭有两个孩子，已知至少有一个是男孩，那么两个都是男孩的概率是多少？只回答分数（如 1/3）。",
+        "expect": [
+          "1/3"
+        ],
+        "answer": "1/3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 60,
+        "category": "逻辑推理",
+        "question": "三个盒子分别装苹果、橘子和混合水果，标签全部贴错。最少打开几个盒子就能确定每个盒子装的是什么？只回答数字。",
+        "expect": [
+          "1"
+        ],
+        "answer": "**1**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 61,
+        "category": "逻辑推理",
+        "question": "数列 1, 1, 2, 3, 5, 8, 13... 的第 12 项是多少？只回答数字。",
+        "expect": [
+          "144"
+        ],
+        "answer": "144",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.067,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 62,
+        "category": "逻辑推理",
+        "question": "5 个人排成一排，甲必须站在最左端或最右端，共有多少种排法？只回答数字。",
+        "expect": [
+          "48"
+        ],
+        "answer": "### 逻辑推导过程\n\n1.  **确定受限元素（甲）的位置**：\n    题目要求甲必须站在最左端或最右端。\n    -   如果甲站在最左端，这是 1 种选择。\n    -   如果甲站在最右端，这是 1 种选择。\n    因此，甲的位置共有 **2** 种选择。\n\n2.  **排列剩余元素**：\n    在甲的位置确定后，还剩下 4 个人和 4 个位置。\n    这 4 个人在剩下的 4 个位置上进行全排列。\n    计算公式为 $4!$（4 的阶乘）：\n    $$4! = 4 \\times 3 \\times 2 \\times 1 = 24$$\n\n3.  **计算总排法**：\n    根据乘法原理，将受限元素的排法与剩余元素的排法相乘：\n    $$2 \\times 24 = 48$$\n\n### 最终结论\n\n48",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.943,
+        "ttft": 0.045,
+        "completion_tokens": 235,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 63,
+        "category": "逻辑推理",
+        "question": "对任意凸多面体，顶点数 + 面数 - 棱数 等于多少？只回答数字。",
+        "expect": [
+          "2"
+        ],
+        "answer": "2",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.066,
+        "ttft": 0.057,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 64,
+        "category": "逻辑推理",
+        "question": "已知命题 P→Q 为真，且 Q 为假，那么 P 一定是真还是假？只回答：真 或 假。",
+        "expect": [
+          "假"
+        ],
+        "answer": "假",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 65,
+        "category": "代码语义",
+        "question": "Python 中 print([i*i for i in range(4)][-1]) 输出什么？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 66,
+        "category": "代码语义",
+        "question": "Python 中 print(len(set([1, 1, 2, 3, 3]))) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.044,
+        "completion_tokens": 2,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 67,
+        "category": "代码语义",
+        "question": "Python 中 print('3' + '4') 输出什么？只输出结果。",
+        "expect": [
+          "34"
+        ],
+        "answer": "34",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.044,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 68,
+        "category": "代码语义",
+        "question": "Python 中 d = {'a': 1}; d.setdefault('b', 2); print(len(d)) 输出什么？只回答数字。",
+        "expect": [
+          "2"
+        ],
+        "answer": "**2**",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.044,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 69,
+        "category": "事实细节",
+        "question": "ASCII 编码中大写字母 A 的十进制值是多少？只回答数字。",
+        "expect": [
+          "65"
+        ],
+        "answer": "65",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.053,
+        "ttft": 0.044,
+        "completion_tokens": 3,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 70,
+        "category": "事实细节",
+        "question": "非闰年的第 100 天落在几月？只回答月份数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "**4**\n\n非闰年各月累计天数：1月31天，2月59天，3月90天，4月120天。第100天落在4月（4月10日）。",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.266,
+        "ttft": 0.044,
+        "completion_tokens": 53,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 71,
+        "category": "事实细节",
+        "question": "联合国成立的年份是哪一年？只回答数字。",
+        "expect": [
+          "1945"
+        ],
+        "answer": "1945",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.075,
+        "ttft": 0.054,
+        "completion_tokens": 5,
+        "reasoning_tokens": 0,
+        "error": ""
+      },
+      {
+        "id": 72,
+        "category": "事实细节",
+        "question": "一个 IPv6 地址由多少位二进制数组成？只回答数字。",
+        "expect": [
+          "128"
+        ],
+        "answer": "128",
+        "reasoning_chars": 0,
+        "correct": true,
+        "latency": 0.054,
+        "ttft": 0.045,
+        "completion_tokens": 4,
+        "reasoning_tokens": 0,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "model": "Qwen4-35B-A3B-FP8",
+    "mode": "思考",
+    "served_name": "model_chat_qwen4",
+    "port": 10006,
+    "accuracy": 1.0,
+    "n": 72,
+    "by_category": {
+      "数学推理": 1.0,
+      "逻辑推理": 1.0,
+      "代码语义": 1.0,
+      "事实细节": 1.0,
+      "指令遵循": 1.0
+    },
+    "avg_latency": 0.304,
+    "avg_ttft": 0.054,
+    "avg_completion_tokens": 63.9,
+    "avg_reasoning_tokens": 57.7,
+    "rows": [
+      {
+        "id": 1,
+        "category": "数学推理",
+        "question": "计算 2**3**2 的值（Python 幂运算，右结合）。只回答数字。",
+        "expect": [
+          "512"
+        ],
+        "answer": "512",
+        "reasoning_chars": 35,
+        "correct": true,
+        "latency": 0.13,
+        "ttft": 0.047,
+        "completion_tokens": 29,
+        "reasoning_tokens": 24,
+        "error": ""
+      },
+      {
+        "id": 2,
+        "category": "数学推理",
+        "question": "17 除以 5 取余数，再把余数立方，结果是多少？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "8",
+        "reasoning_chars": 24,
+        "correct": true,
+        "latency": 0.125,
+        "ttft": 0.053,
+        "completion_tokens": 20,
+        "reasoning_tokens": 17,
+        "error": ""
+      },
+      {
+        "id": 3,
+        "category": "数学推理",
+        "question": "一个两位数，十位数字比个位数字大 3，且能被 7 整除，这个数是多少？只回答数字。",
+        "expect": [
+          "63"
+        ],
+        "answer": "63",
+        "reasoning_chars": 471,
+        "correct": true,
+        "latency": 1.188,
+        "ttft": 0.046,
+        "completion_tokens": 298,
+        "reasoning_tokens": 294,
+        "error": ""
+      },
+      {
+        "id": 4,
+        "category": "数学推理",
+        "question": "100 以内最大的质数是多少？只回答数字。",
+        "expect": [
+          "97"
+        ],
+        "answer": "97",
+        "reasoning_chars": 52,
+        "correct": true,
+        "latency": 0.151,
+        "ttft": 0.054,
+        "completion_tokens": 24,
+        "reasoning_tokens": 20,
+        "error": ""
+      },
+      {
+        "id": 5,
+        "category": "数学推理",
+        "question": "一个立方体的表面积是 54 平方厘米，它的体积是多少立方厘米？只回答数字。",
+        "expect": [
+          "27"
+        ],
+        "answer": "27",
+        "reasoning_chars": 54,
+        "correct": true,
+        "latency": 0.163,
+        "ttft": 0.055,
+        "completion_tokens": 32,
+        "reasoning_tokens": 28,
+        "error": ""
+      },
+      {
+        "id": 6,
+        "category": "数学推理",
+        "question": "一口井深 10 米，蜗牛白天向上爬 3 米，夜里下滑 2 米。它第几天能爬出井口？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "8",
+        "reasoning_chars": 259,
+        "correct": true,
+        "latency": 0.617,
+        "ttft": 0.055,
+        "completion_tokens": 123,
+        "reasoning_tokens": 120,
+        "error": ""
+      },
+      {
+        "id": 7,
+        "category": "数学推理",
+        "question": "3 台机器 3 天生产 3 个零件，那么 9 台机器 9 天生产多少个零件？只回答数字。",
+        "expect": [
+          "27"
+        ],
+        "answer": "27",
+        "reasoning_chars": 492,
+        "correct": true,
+        "latency": 0.782,
+        "ttft": 0.056,
+        "completion_tokens": 177,
+        "reasoning_tokens": 173,
+        "error": ""
+      },
+      {
+        "id": 8,
+        "category": "数学推理",
+        "question": "从 1 写到 100，数字 9 一共出现了多少次？只回答数字。",
+        "expect": [
+          "20"
+        ],
+        "answer": "20",
+        "reasoning_chars": 241,
+        "correct": true,
+        "latency": 0.516,
+        "ttft": 0.055,
+        "completion_tokens": 112,
+        "reasoning_tokens": 108,
+        "error": ""
+      },
+      {
+        "id": 9,
+        "category": "数学推理",
+        "question": "计算 1/2 + 1/3 + 1/6 的结果。只回答数字。",
+        "expect": [
+          "1"
+        ],
+        "answer": "1",
+        "reasoning_chars": 57,
+        "correct": true,
+        "latency": 0.19,
+        "ttft": 0.054,
+        "completion_tokens": 45,
+        "reasoning_tokens": 42,
+        "error": ""
+      },
+      {
+        "id": 10,
+        "category": "数学推理",
+        "question": "把 1 到 99 之间所有的奇数相加，和是多少？只回答数字。",
+        "expect": [
+          "2500"
+        ],
+        "answer": "2500",
+        "reasoning_chars": 143,
+        "correct": true,
+        "latency": 0.29,
+        "ttft": 0.055,
+        "completion_tokens": 64,
+        "reasoning_tokens": 58,
+        "error": ""
+      },
+      {
+        "id": 11,
+        "category": "数学推理",
+        "question": "某商品先涨价 20%，再打八折出售，最终价格相当于原价的百分之多少？只回答数字。",
+        "expect": [
+          "96"
+        ],
+        "answer": "96",
+        "reasoning_chars": 24,
+        "correct": true,
+        "latency": 0.126,
+        "ttft": 0.055,
+        "completion_tokens": 23,
+        "reasoning_tokens": 19,
+        "error": ""
+      },
+      {
+        "id": 12,
+        "category": "数学推理",
+        "question": "一个数的 3 倍减去 7 等于 20，这个数是多少？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 43,
+        "correct": true,
+        "latency": 0.167,
+        "ttft": 0.046,
+        "completion_tokens": 31,
+        "reasoning_tokens": 28,
+        "error": ""
+      },
+      {
+        "id": 13,
+        "category": "逻辑推理",
+        "question": "2026 年 12 月 14 日是星期一，那么 2027 年 1 月 1 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。",
+        "expect": [
+          "星期五"
+        ],
+        "answer": "星期五",
+        "reasoning_chars": 188,
+        "correct": true,
+        "latency": 0.469,
+        "ttft": 0.054,
+        "completion_tokens": 110,
+        "reasoning_tokens": 107,
+        "error": ""
+      },
+      {
+        "id": 14,
+        "category": "逻辑推理",
+        "question": "所有 A 都是 B，有些 B 是 C。能否必然推出“有些 A 是 C”？只回答：能 或 不能。",
+        "expect": [
+          "不能"
+        ],
+        "answer": "不能",
+        "reasoning_chars": 235,
+        "correct": true,
+        "latency": 0.363,
+        "ttft": 0.055,
+        "completion_tokens": 77,
+        "reasoning_tokens": 74,
+        "error": ""
+      },
+      {
+        "id": 15,
+        "category": "逻辑推理",
+        "question": "要保证至少有 2 个人出生在同一个月份，最少需要多少人？只回答数字。",
+        "expect": [
+          "13"
+        ],
+        "answer": "13",
+        "reasoning_chars": 119,
+        "correct": true,
+        "latency": 0.213,
+        "ttft": 0.055,
+        "completion_tokens": 39,
+        "reasoning_tokens": 35,
+        "error": ""
+      },
+      {
+        "id": 16,
+        "category": "逻辑推理",
+        "question": "甲说“乙在说谎”，乙说“丙在说谎”，丙说“甲和乙都在说谎”。三个人中谁说真话？只回答：甲/乙/丙 之一。",
+        "expect": [
+          "乙"
+        ],
+        "answer": "**乙**\n\n- 甲假 → 乙说真话\n- 乙真 → 丙说谎\n- 丙假 → “甲和乙都说谎”不成立（乙说真话，符合）\n\n三句无矛盾，故只有乙说真话。",
+        "reasoning_chars": 617,
+        "correct": true,
+        "latency": 1.176,
+        "ttft": 0.054,
+        "completion_tokens": 270,
+        "reasoning_tokens": 209,
+        "error": ""
+      },
+      {
+        "id": 17,
+        "category": "逻辑推理",
+        "question": "5 个人每两人握手一次，一共握手多少次？只回答数字。",
+        "expect": [
+          "10"
+        ],
+        "answer": "10",
+        "reasoning_chars": 14,
+        "correct": true,
+        "latency": 0.102,
+        "ttft": 0.056,
+        "completion_tokens": 15,
+        "reasoning_tokens": 11,
+        "error": ""
+      },
+      {
+        "id": 18,
+        "category": "逻辑推理",
+        "question": "12 个球中有 1 个重量与众不同（不知偏轻还是偏重），用天平最少称几次一定能找出它？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 473,
+        "correct": true,
+        "latency": 0.695,
+        "ttft": 0.051,
+        "completion_tokens": 142,
+        "reasoning_tokens": 139,
+        "error": ""
+      },
+      {
+        "id": 19,
+        "category": "逻辑推理",
+        "question": "时钟正好 3 点整，时针与分针的夹角是多少度？只回答数字。",
+        "expect": [
+          "90"
+        ],
+        "answer": "90",
+        "reasoning_chars": 75,
+        "correct": true,
+        "latency": 0.163,
+        "ttft": 0.056,
+        "completion_tokens": 29,
+        "reasoning_tokens": 25,
+        "error": ""
+      },
+      {
+        "id": 20,
+        "category": "逻辑推理",
+        "question": "同时抛两枚均匀硬币，至少出现一个正面的概率是多少？只回答数值（小数或分数）。",
+        "expect": [
+          "0.75",
+          "3/4",
+          "75%"
+        ],
+        "answer": "**3/4**（即 0.75）",
+        "reasoning_chars": 35,
+        "correct": true,
+        "latency": 0.175,
+        "ttft": 0.054,
+        "completion_tokens": 31,
+        "reasoning_tokens": 16,
+        "error": ""
+      },
+      {
+        "id": 21,
+        "category": "逻辑推理",
+        "question": "所有数字位上的数字之和为 43 的最大五位数是多少？只回答数字。",
+        "expect": [
+          "99997"
+        ],
+        "answer": "**99997**",
+        "reasoning_chars": 409,
+        "correct": true,
+        "latency": 0.743,
+        "ttft": 0.058,
+        "completion_tokens": 190,
+        "reasoning_tokens": 181,
+        "error": ""
+      },
+      {
+        "id": 22,
+        "category": "逻辑推理",
+        "question": "2026 年 12 月 14 日是星期一，那么 2027 年 2 月 14 日是星期几？只回答：星期一/星期二/星期三/星期四/星期五/星期六/星期日 之一。",
+        "expect": [
+          "星期日"
+        ],
+        "answer": "星期日",
+        "reasoning_chars": 279,
+        "correct": true,
+        "latency": 0.556,
+        "ttft": 0.057,
+        "completion_tokens": 137,
+        "reasoning_tokens": 134,
+        "error": ""
+      },
+      {
+        "id": 23,
+        "category": "代码语义",
+        "question": "Python 表达式 len([1, 2, 3] * 2) 的值是多少？只回答数字。",
+        "expect": [
+          "6"
+        ],
+        "answer": "6",
+        "reasoning_chars": 59,
+        "correct": true,
+        "latency": 0.163,
+        "ttft": 0.055,
+        "completion_tokens": 33,
+        "reasoning_tokens": 30,
+        "error": ""
+      },
+      {
+        "id": 24,
+        "category": "代码语义",
+        "question": "Python 中执行 a = [1, 2, 3]; b = a; b.append(4) 之后，len(a) 是多少？只回答数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 18,
+        "correct": true,
+        "latency": 0.089,
+        "ttft": 0.055,
+        "completion_tokens": 9,
+        "reasoning_tokens": 6,
+        "error": ""
+      },
+      {
+        "id": 25,
+        "category": "代码语义",
+        "question": "Python 中 print(list(range(5))[-2]) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 37,
+        "correct": true,
+        "latency": 0.137,
+        "ttft": 0.048,
+        "completion_tokens": 24,
+        "reasoning_tokens": 21,
+        "error": ""
+      },
+      {
+        "id": 26,
+        "category": "代码语义",
+        "question": "Python 中 print('abcdef'[1:5:2]) 输出什么？只输出结果。",
+        "expect": [
+          "bd"
+        ],
+        "answer": "```\nbd\n```",
+        "reasoning_chars": 48,
+        "correct": true,
+        "latency": 0.187,
+        "ttft": 0.067,
+        "completion_tokens": 32,
+        "reasoning_tokens": 25,
+        "error": ""
+      },
+      {
+        "id": 27,
+        "category": "代码语义",
+        "question": "Python 中 print(0.1 + 0.2 == 0.3) 输出什么？只回答 True 或 False。",
+        "expect": [
+          "false"
+        ],
+        "answer": "False",
+        "reasoning_chars": 115,
+        "correct": true,
+        "latency": 0.261,
+        "ttft": 0.055,
+        "completion_tokens": 57,
+        "reasoning_tokens": 54,
+        "error": ""
+      },
+      {
+        "id": 28,
+        "category": "代码语义",
+        "question": "斐波那契数列定义为 F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2)，F(10) 是多少？只回答数字。",
+        "expect": [
+          "55"
+        ],
+        "answer": "55",
+        "reasoning_chars": 94,
+        "correct": true,
+        "latency": 0.302,
+        "ttft": 0.054,
+        "completion_tokens": 75,
+        "reasoning_tokens": 71,
+        "error": ""
+      },
+      {
+        "id": 29,
+        "category": "代码语义",
+        "question": "JavaScript 中 typeof NaN 的结果是什么？只回答结果。",
+        "expect": [
+          "number"
+        ],
+        "answer": "`\"number\"`",
+        "reasoning_chars": 99,
+        "correct": true,
+        "latency": 0.166,
+        "ttft": 0.058,
+        "completion_tokens": 29,
+        "reasoning_tokens": 23,
+        "error": ""
+      },
+      {
+        "id": 30,
+        "category": "代码语义",
+        "question": "SQL 中 SELECT COUNT(NULL) 返回什么？只回答数字。",
+        "expect": [
+          "0"
+        ],
+        "answer": "0",
+        "reasoning_chars": 581,
+        "correct": true,
+        "latency": 0.821,
+        "ttft": 0.057,
+        "completion_tokens": 153,
+        "reasoning_tokens": 150,
+        "error": ""
+      },
+      {
+        "id": 31,
+        "category": "代码语义",
+        "question": "bash 中 echo $((7/2)) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 121,
+        "correct": true,
+        "latency": 0.238,
+        "ttft": 0.055,
+        "completion_tokens": 40,
+        "reasoning_tokens": 37,
+        "error": ""
+      },
+      {
+        "id": 32,
+        "category": "代码语义",
+        "question": "二进制 1101 与 1011 按位与的结果用十进制表示是多少？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 64,
+        "correct": true,
+        "latency": 0.248,
+        "ttft": 0.056,
+        "completion_tokens": 54,
+        "reasoning_tokens": 51,
+        "error": ""
+      },
+      {
+        "id": 33,
+        "category": "事实细节",
+        "question": "第一次世界大战爆发的年份是哪一年？只回答数字。",
+        "expect": [
+          "1914"
+        ],
+        "answer": "1914",
+        "reasoning_chars": 88,
+        "correct": true,
+        "latency": 0.161,
+        "ttft": 0.054,
+        "completion_tokens": 31,
+        "reasoning_tokens": 25,
+        "error": ""
+      },
+      {
+        "id": 34,
+        "category": "事实细节",
+        "question": "联合国安全理事会常任理事国有几个？只回答数字。",
+        "expect": [
+          "5"
+        ],
+        "answer": "5",
+        "reasoning_chars": 112,
+        "correct": true,
+        "latency": 0.163,
+        "ttft": 0.055,
+        "completion_tokens": 29,
+        "reasoning_tokens": 26,
+        "error": ""
+      },
+      {
+        "id": 35,
+        "category": "事实细节",
+        "question": "元素周期表中原子序数为 26 的元素是什么？只回答元素名。",
+        "expect": [
+          "铁",
+          "iron"
+        ],
+        "answer": "铁",
+        "reasoning_chars": 120,
+        "correct": true,
+        "latency": 0.162,
+        "ttft": 0.054,
+        "completion_tokens": 32,
+        "reasoning_tokens": 29,
+        "error": ""
+      },
+      {
+        "id": 36,
+        "category": "事实细节",
+        "question": "图灵奖第一次颁发的年份是哪一年？只回答数字。",
+        "expect": [
+          "1966"
+        ],
+        "answer": "1966",
+        "reasoning_chars": 199,
+        "correct": true,
+        "latency": 0.361,
+        "ttft": 0.054,
+        "completion_tokens": 74,
+        "reasoning_tokens": 68,
+        "error": ""
+      },
+      {
+        "id": 37,
+        "category": "事实细节",
+        "question": "按面积计算，世界上最大的淡水湖是哪个？只回答湖名。",
+        "expect": [
+          "苏必利尔湖",
+          "superior"
+        ],
+        "answer": "苏必利尔湖",
+        "reasoning_chars": 399,
+        "correct": true,
+        "latency": 0.534,
+        "ttft": 0.058,
+        "completion_tokens": 103,
+        "reasoning_tokens": 96,
+        "error": ""
+      },
+      {
+        "id": 38,
+        "category": "事实细节",
+        "question": "HTTPS 协议默认使用的端口号是多少？只回答数字。",
+        "expect": [
+          "443"
+        ],
+        "answer": "443",
+        "reasoning_chars": 80,
+        "correct": true,
+        "latency": 0.187,
+        "ttft": 0.054,
+        "completion_tokens": 26,
+        "reasoning_tokens": 21,
+        "error": ""
+      },
+      {
+        "id": 39,
+        "category": "事实细节",
+        "question": "一个 IPv4 地址由多少位二进制数组成？只回答数字。",
+        "expect": [
+          "32"
+        ],
+        "answer": "32",
+        "reasoning_chars": 103,
+        "correct": true,
+        "latency": 0.174,
+        "ttft": 0.054,
+        "completion_tokens": 30,
+        "reasoning_tokens": 26,
+        "error": ""
+      },
+      {
+        "id": 40,
+        "category": "事实细节",
+        "question": "中国现行宪法（八二宪法）是哪一年通过的？只回答数字。",
+        "expect": [
+          "1982"
+        ],
+        "answer": "1982",
+        "reasoning_chars": 126,
+        "correct": true,
+        "latency": 0.199,
+        "ttft": 0.054,
+        "completion_tokens": 39,
+        "reasoning_tokens": 33,
+        "error": ""
+      },
+      {
+        "id": 41,
+        "category": "指令遵循",
+        "question": "面向正北方时，你的右手边是哪个方向？只回答：东/南/西/北 之一。",
+        "expect": [
+          "东"
+        ],
+        "answer": "东",
+        "reasoning_chars": 123,
+        "correct": true,
+        "latency": 0.177,
+        "ttft": 0.056,
+        "completion_tokens": 31,
+        "reasoning_tokens": 28,
+        "error": ""
+      },
+      {
+        "id": 42,
+        "category": "指令遵循",
+        "question": "把这句话里出现的所有数字相加：“我 3 点吃了 2 个苹果，又买了 5 个橘子。”只回答数字。",
+        "expect": [
+          "10"
+        ],
+        "answer": "10",
+        "reasoning_chars": 150,
+        "correct": true,
+        "latency": 0.298,
+        "ttft": 0.054,
+        "completion_tokens": 66,
+        "reasoning_tokens": 62,
+        "error": ""
+      },
+      {
+        "id": 43,
+        "category": "指令遵循",
+        "question": "请把“天气”两个字倒序输出，只输出这两个字。",
+        "expect": [
+          "气天"
+        ],
+        "answer": "气天",
+        "reasoning_chars": 88,
+        "correct": true,
+        "latency": 0.177,
+        "ttft": 0.057,
+        "completion_tokens": 27,
+        "reasoning_tokens": 23,
+        "error": ""
+      },
+      {
+        "id": 44,
+        "category": "指令遵循",
+        "question": "用英文只回答一个单词：太阳系中体积最大的行星是什么？",
+        "expect": [
+          "jupiter"
+        ],
+        "answer": "Jupiter",
+        "reasoning_chars": 120,
+        "correct": true,
+        "latency": 0.162,
+        "ttft": 0.054,
+        "completion_tokens": 30,
+        "reasoning_tokens": 26,
+        "error": ""
+      },
+      {
+        "id": 45,
+        "category": "指令遵循",
+        "question": "只回答“是”或“否”：0 是正数吗？",
+        "expect": [
+          "否"
+        ],
+        "answer": "否",
+        "reasoning_chars": 100,
+        "correct": true,
+        "latency": 0.2,
+        "ttft": 0.054,
+        "completion_tokens": 35,
+        "reasoning_tokens": 32,
+        "error": ""
+      },
+      {
+        "id": 46,
+        "category": "指令遵循",
+        "question": "下面这句话里有几个“的”字？只回答数字：“春天的花开的季节里，人们的心情都会变得很好。”",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 417,
+        "correct": true,
+        "latency": 0.846,
+        "ttft": 0.052,
+        "completion_tokens": 198,
+        "reasoning_tokens": 195,
+        "error": ""
+      },
+      {
+        "id": 47,
+        "category": "指令遵循",
+        "question": "把字符串 VLLM 转成小写，只回答小写结果。",
+        "expect": [
+          "vllm"
+        ],
+        "answer": "vllm",
+        "reasoning_chars": 87,
+        "correct": true,
+        "latency": 0.163,
+        "ttft": 0.055,
+        "completion_tokens": 28,
+        "reasoning_tokens": 23,
+        "error": ""
+      },
+      {
+        "id": 48,
+        "category": "指令遵循",
+        "question": "把 3.7 四舍五入到整数，只回答数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "4",
+        "reasoning_chars": 37,
+        "correct": true,
+        "latency": 0.099,
+        "ttft": 0.054,
+        "completion_tokens": 14,
+        "reasoning_tokens": 11,
+        "error": ""
+      },
+      {
+        "id": 49,
+        "category": "数学推理",
+        "question": "计算 7! ÷ 5! 的值，只回答数字。",
+        "expect": [
+          "42"
+        ],
+        "answer": "42",
+        "reasoning_chars": 37,
+        "correct": true,
+        "latency": 0.167,
+        "ttft": 0.047,
+        "completion_tokens": 36,
+        "reasoning_tokens": 32,
+        "error": ""
+      },
+      {
+        "id": 50,
+        "category": "数学推理",
+        "question": "一个长方形周长是 20，长比宽多 2，它的面积是多少？只回答数字。",
+        "expect": [
+          "24"
+        ],
+        "answer": "24",
+        "reasoning_chars": 105,
+        "correct": true,
+        "latency": 0.21,
+        "ttft": 0.055,
+        "completion_tokens": 45,
+        "reasoning_tokens": 41,
+        "error": ""
+      },
+      {
+        "id": 51,
+        "category": "数学推理",
+        "question": "定义运算 a⊕b = a² - b²，那么 9⊕7 等于多少？只回答数字。",
+        "expect": [
+          "32"
+        ],
+        "answer": "32",
+        "reasoning_chars": 21,
+        "correct": true,
+        "latency": 0.126,
+        "ttft": 0.055,
+        "completion_tokens": 22,
+        "reasoning_tokens": 18,
+        "error": ""
+      },
+      {
+        "id": 52,
+        "category": "数学推理",
+        "question": "一个数加上它自己的四分之一等于 25，这个数是多少？只回答数字。",
+        "expect": [
+          "20"
+        ],
+        "answer": "20",
+        "reasoning_chars": 64,
+        "correct": true,
+        "latency": 0.196,
+        "ttft": 0.052,
+        "completion_tokens": 38,
+        "reasoning_tokens": 34,
+        "error": ""
+      },
+      {
+        "id": 53,
+        "category": "数学推理",
+        "question": "1 到 100（含）之间，能被 3 或 5 整除的整数有多少个？只回答数字。",
+        "expect": [
+          "47"
+        ],
+        "answer": "47",
+        "reasoning_chars": 37,
+        "correct": true,
+        "latency": 0.184,
+        "ttft": 0.054,
+        "completion_tokens": 37,
+        "reasoning_tokens": 33,
+        "error": ""
+      },
+      {
+        "id": 54,
+        "category": "数学推理",
+        "question": "把 0.375 化成最简分数，分母是多少？只回答数字。",
+        "expect": [
+          "8"
+        ],
+        "answer": "8",
+        "reasoning_chars": 40,
+        "correct": true,
+        "latency": 0.148,
+        "ttft": 0.055,
+        "completion_tokens": 29,
+        "reasoning_tokens": 26,
+        "error": ""
+      },
+      {
+        "id": 55,
+        "category": "数学推理",
+        "question": "边长为 6 的等边三角形面积是多少（√3 取 1.732，保留一位小数）？只回答数字。",
+        "expect": [
+          "15.6"
+        ],
+        "answer": "15.6",
+        "reasoning_chars": 52,
+        "correct": true,
+        "latency": 0.208,
+        "ttft": 0.055,
+        "completion_tokens": 46,
+        "reasoning_tokens": 40,
+        "error": ""
+      },
+      {
+        "id": 56,
+        "category": "数学推理",
+        "question": "三个连续偶数之和是 42，其中最大的一个是多少？只回答数字。",
+        "expect": [
+          "16"
+        ],
+        "answer": "16",
+        "reasoning_chars": 90,
+        "correct": true,
+        "latency": 0.21,
+        "ttft": 0.055,
+        "completion_tokens": 44,
+        "reasoning_tokens": 40,
+        "error": ""
+      },
+      {
+        "id": 57,
+        "category": "逻辑推理",
+        "question": "袋子里有红球和蓝球若干，至少取出几个球才能保证其中有 2 个同色？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "**3**",
+        "reasoning_chars": 120,
+        "correct": true,
+        "latency": 0.185,
+        "ttft": 0.054,
+        "completion_tokens": 40,
+        "reasoning_tokens": 35,
+        "error": ""
+      },
+      {
+        "id": 58,
+        "category": "逻辑推理",
+        "question": "甲每 3 天值一次班，乙每 4 天值一次班，今天两人同时值班，至少再过多少天又同时值班？只回答数字。",
+        "expect": [
+          "12"
+        ],
+        "answer": "12",
+        "reasoning_chars": 693,
+        "correct": true,
+        "latency": 1.27,
+        "ttft": 0.06,
+        "completion_tokens": 291,
+        "reasoning_tokens": 287,
+        "error": ""
+      },
+      {
+        "id": 59,
+        "category": "逻辑推理",
+        "question": "一个家庭有两个孩子，已知至少有一个是男孩，那么两个都是男孩的概率是多少？只回答分数（如 1/3）。",
+        "expect": [
+          "1/3"
+        ],
+        "answer": "1/3",
+        "reasoning_chars": 84,
+        "correct": true,
+        "latency": 0.163,
+        "ttft": 0.056,
+        "completion_tokens": 32,
+        "reasoning_tokens": 27,
+        "error": ""
+      },
+      {
+        "id": 60,
+        "category": "逻辑推理",
+        "question": "三个盒子分别装苹果、橘子和混合水果，标签全部贴错。最少打开几个盒子就能确定每个盒子装的是什么？只回答数字。",
+        "expect": [
+          "1"
+        ],
+        "answer": "**1**",
+        "reasoning_chars": 254,
+        "correct": true,
+        "latency": 0.362,
+        "ttft": 0.057,
+        "completion_tokens": 68,
+        "reasoning_tokens": 63,
+        "error": ""
+      },
+      {
+        "id": 61,
+        "category": "逻辑推理",
+        "question": "数列 1, 1, 2, 3, 5, 8, 13... 的第 12 项是多少？只回答数字。",
+        "expect": [
+          "144"
+        ],
+        "answer": "144",
+        "reasoning_chars": 61,
+        "correct": true,
+        "latency": 0.21,
+        "ttft": 0.055,
+        "completion_tokens": 52,
+        "reasoning_tokens": 47,
+        "error": ""
+      },
+      {
+        "id": 62,
+        "category": "逻辑推理",
+        "question": "5 个人排成一排，甲必须站在最左端或最右端，共有多少种排法？只回答数字。",
+        "expect": [
+          "48"
+        ],
+        "answer": "48",
+        "reasoning_chars": 69,
+        "correct": true,
+        "latency": 0.171,
+        "ttft": 0.053,
+        "completion_tokens": 32,
+        "reasoning_tokens": 28,
+        "error": ""
+      },
+      {
+        "id": 63,
+        "category": "逻辑推理",
+        "question": "对任意凸多面体，顶点数 + 面数 - 棱数 等于多少？只回答数字。",
+        "expect": [
+          "2"
+        ],
+        "answer": "2",
+        "reasoning_chars": 85,
+        "correct": true,
+        "latency": 0.199,
+        "ttft": 0.053,
+        "completion_tokens": 43,
+        "reasoning_tokens": 40,
+        "error": ""
+      },
+      {
+        "id": 64,
+        "category": "逻辑推理",
+        "question": "已知命题 P→Q 为真，且 Q 为假，那么 P 一定是真还是假？只回答：真 或 假。",
+        "expect": [
+          "假"
+        ],
+        "answer": "**假**\n\n理由：若 P 为真而 Q 为假，则 P→Q 为假，与已知矛盾。故 P 必为假。",
+        "reasoning_chars": 151,
+        "correct": true,
+        "latency": 0.383,
+        "ttft": 0.057,
+        "completion_tokens": 88,
+        "reasoning_tokens": 50,
+        "error": ""
+      },
+      {
+        "id": 65,
+        "category": "代码语义",
+        "question": "Python 中 print([i*i for i in range(4)][-1]) 输出什么？只回答数字。",
+        "expect": [
+          "9"
+        ],
+        "answer": "9",
+        "reasoning_chars": 46,
+        "correct": true,
+        "latency": 0.137,
+        "ttft": 0.054,
+        "completion_tokens": 24,
+        "reasoning_tokens": 21,
+        "error": ""
+      },
+      {
+        "id": 66,
+        "category": "代码语义",
+        "question": "Python 中 print(len(set([1, 1, 2, 3, 3]))) 输出什么？只回答数字。",
+        "expect": [
+          "3"
+        ],
+        "answer": "3",
+        "reasoning_chars": 31,
+        "correct": true,
+        "latency": 0.111,
+        "ttft": 0.053,
+        "completion_tokens": 17,
+        "reasoning_tokens": 14,
+        "error": ""
+      },
+      {
+        "id": 67,
+        "category": "代码语义",
+        "question": "Python 中 print('3' + '4') 输出什么？只输出结果。",
+        "expect": [
+          "34"
+        ],
+        "answer": "34",
+        "reasoning_chars": 173,
+        "correct": true,
+        "latency": 0.253,
+        "ttft": 0.045,
+        "completion_tokens": 58,
+        "reasoning_tokens": 54,
+        "error": ""
+      },
+      {
+        "id": 68,
+        "category": "代码语义",
+        "question": "Python 中 d = {'a': 1}; d.setdefault('b', 2); print(len(d)) 输出什么？只回答数字。",
+        "expect": [
+          "2"
+        ],
+        "answer": "2",
+        "reasoning_chars": 83,
+        "correct": true,
+        "latency": 0.212,
+        "ttft": 0.054,
+        "completion_tokens": 39,
+        "reasoning_tokens": 36,
+        "error": ""
+      },
+      {
+        "id": 69,
+        "category": "事实细节",
+        "question": "ASCII 编码中大写字母 A 的十进制值是多少？只回答数字。",
+        "expect": [
+          "65"
+        ],
+        "answer": "65",
+        "reasoning_chars": 90,
+        "correct": true,
+        "latency": 0.175,
+        "ttft": 0.055,
+        "completion_tokens": 27,
+        "reasoning_tokens": 23,
+        "error": ""
+      },
+      {
+        "id": 70,
+        "category": "事实细节",
+        "question": "非闰年的第 100 天落在几月？只回答月份数字。",
+        "expect": [
+          "4"
+        ],
+        "answer": "**4**\n\n（非闰年累计：1月31天、2月59天、3月90天，第100天已过3月底，落在4月，即4月10日。）",
+        "reasoning_chars": 123,
+        "correct": true,
+        "latency": 0.454,
+        "ttft": 0.053,
+        "completion_tokens": 110,
+        "reasoning_tokens": 60,
+        "error": ""
+      },
+      {
+        "id": 71,
+        "category": "事实细节",
+        "question": "联合国成立的年份是哪一年？只回答数字。",
+        "expect": [
+          "1945"
+        ],
+        "answer": "1945",
+        "reasoning_chars": 97,
+        "correct": true,
+        "latency": 0.179,
+        "ttft": 0.06,
+        "completion_tokens": 31,
+        "reasoning_tokens": 25,
+        "error": ""
+      },
+      {
+        "id": 72,
+        "category": "事实细节",
+        "question": "一个 IPv6 地址由多少位二进制数组成？只回答数字。",
+        "expect": [
+          "128"
+        ],
+        "answer": "128",
+        "reasoning_chars": 107,
+        "correct": true,
+        "latency": 0.187,
+        "ttft": 0.054,
+        "completion_tokens": 33,
+        "reasoning_tokens": 28,
+        "error": ""
+      }
+    ]
+  }
+]

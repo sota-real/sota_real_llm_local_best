@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this benchmark in your work, please cite it as well as the compared models."
+title: "本地部署 LLM 服务选型实验（Qwen3.8-27B-FP8 vs Qwen4-35B-A3B-FP8）"
+type: software
+authors:
+  - given-names: "wangxu"
+version: "0.1.0"
+date-released: "2026-12-15"
+license: Apache-2.0
+repository-code: "https://example.com/sota_real_llm_local_best"
+abstract: >-
+  sota_real 系列中的 llm_local_best 方向。在固定题库（72 题）与固定压测参数下，
+  本地实测两个模型服务的问答效果、吞吐、延迟、长上下文与部署成本，
+  按维度维护当前时间点的选型结论。汇总报告见 README.md，完整数据表见 REPORT.md。
