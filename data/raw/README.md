@@ -20,7 +20,7 @@
 | `mode` | `number`（数值容差）/ `contains`（关键词包含）/ 其它按精确匹配 |
 | `max_tokens` | 可选，非思考模式的单题上限 |
 
-字段级约定见 [docs/io_contract.md](../docs/io_contract.md) §2。
+字段级约定见 [docs/io_contract.md](../../docs/io_contract.md) §2。
 
 ## SOURCES.json 格式
 

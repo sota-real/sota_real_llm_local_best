@@ -16,7 +16,7 @@ class MethodResult:
 
     字段
     ----
-    method: 方案名（与 ``outputs/<method>/``、``docs/methods/<method>/`` 一致）。
+    method: 方案名（与 ``methods/<method>/`` 目录名、``method.json.name`` 一致）。
     dataset: 数据集名（``qa72`` 问答集 / ``serving_load`` 压测集）。
     metrics: 统一指标，键名来自 docs/io_contract.md §5。
     artifacts: 产物路径，相对仓库根（如 ``docs/figures/quality.png``）。

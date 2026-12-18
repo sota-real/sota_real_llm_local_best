@@ -1,7 +1,7 @@
 """图件索引与链接自检。
 
 1. 扫描 docs/figures 下的图片，按前缀分组写 docs/figures/INDEX.md；
-2. 检查 README.md / REPORT.md 与 docs/**/*.md 中的本地图片 / 文档链接是否存在。
+2. 检查 README.md / REPORT.md、docs/**/*.md 与 methods/**/*.md 中的本地图片 / 文档链接是否存在。
 
 用法：
     python scripts/make_figures.py
@@ -42,7 +42,12 @@ def write_index(fig_dir: Path, groups: dict[str, list[str]]) -> Path:
 
 
 def check_links() -> list[tuple[str, str]]:
-    files = [ROOT / "README.md", ROOT / "REPORT.md", *sorted((ROOT / "docs").rglob("*.md"))]
+    files = [
+        ROOT / "README.md",
+        ROOT / "REPORT.md",
+        *sorted((ROOT / "docs").rglob("*.md")),
+        *sorted((ROOT / "methods").rglob("*.md")),
+    ]
     bad: list[tuple[str, str]] = []
     for path in files:
         if not path.is_file() or path.name == "INDEX.md" or "_template" in path.parts:

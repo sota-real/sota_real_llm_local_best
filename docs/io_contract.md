@@ -29,7 +29,7 @@
 
 | 字段 | 类型 | 说明 |
 |---|---|---|
-| `method` | str | 方案名（`qwen3_8_27b_fp8` / `qwen4_35b_a3b_fp8`），与 `outputs/<method>/`、`docs/methods/<method>/` 一致 |
+| `method` | str | 方案名（`qwen3_8_27b_fp8` / `qwen4_35b_a3b_fp8`），与 `methods/<method>/` 目录名、`method.json.name` 一致 |
 | `dataset` | str | `qa72` 或 `serving_load` |
 | `metrics` | dict[str, float] | 统一指标，键名见 §5 |
 | `artifacts` | dict[str, str] | 产物路径（相对仓库根） |
@@ -42,18 +42,21 @@
 ```
 <repo>/
 ├── REPORT.md                     # 由 report.py 生成（完整数据表）
-├── outputs/<method>/
-│   └── metrics.json              # 按 dataset 嵌套的统一指标（不入库）
+├── methods/<method>/
+│   ├── method.json               # 方案元数据（name / display_name / status / license）
+│   ├── adapter.py                # 方案清单：导出 NAME 与 SPEC（部署参数）
+│   ├── README.md                 # 方法报告
+│   ├── paper/                    # 模型卡 / 论文 / 权重来源
+│   ├── results/                  # metrics.json 归档（入库）+ README
+│   ├── data/                     # 输入题库与产物路径说明
+│   ├── outputs/                  # 运行产物（不入库）：metrics.json
+│   └── weights/                  # 权重（不入库，可选）
+├── outputs/README.md             # 跨方案共享缓存说明
 └── docs/
     ├── metrics/raw/
     │   ├── quality.json          # 原始问答结果（含逐题 rows）
     │   ├── perf.json             # 原始压测结果（throughput / long_context）
-    │   └── summary.json          # 跨方案汇总（由 collect_metrics 生成）
-    ├── methods/<method>/
-    │   ├── README.md             # 方法报告
-    │   ├── paper/                # 模型卡 / 论文 / 权重来源
-    │   ├── results/              # metrics.json 归档 + README
-    │   └── data/                 # 输入题库与产物路径说明
+    │   └── summary.json          # 跨方案汇总（由 collect_metrics 从 methods/*/results/metrics.json 生成）
     └── figures/
         ├── quality.png  throughput.png  ttft.png
         └── INDEX.md              # 由 scripts/make_figures.py 生成
@@ -82,8 +85,8 @@
 
 ## 6 新增方案的最小要求
 
-1. `src/.../methods/<name>.py` 给出 `SPEC`（服务名 / 端口 / 卡号 / 权重 / KV 池 / 上下文上限），并在 `MODULES` 登记；
+1. 新建 `methods/<name>/`（snake_case）并写 `method.json`；在 `adapter.py` 导出 `NAME` 与 `SPEC`（服务名 / 端口 / 卡号 / 权重 / KV 池 / 上下文上限），`registry.py` 自动发现，无需中央注册表；
 2. 两种模式（思考 / 非思考）都跑，题库与压测参数不改；
-3. 建 `docs/methods/<name>/` 四件套，写清部署参数 / 计时口径 / 失败模式 / 许可；
-4. `outputs/<name>/metrics.json` 与 `docs/methods/<name>/results/metrics.json` 同源（由 `summary.write_results` 写出）；
-5. 更新根 `README.md` 榜单与 `docs/metrics/raw/summary.json`。
+3. 在 `methods/<name>/` 下建 README + paper/ + results/ + data/，写清部署参数 / 计时口径 / 失败模式 / 许可；
+4. `methods/<name>/outputs/metrics.json` 与 `methods/<name>/results/metrics.json` 同源（由 `summary.write_results` 写出）；
+5. 更新根 `README.md` 榜单与 `docs/metrics/raw/summary.json`（`report` 生成）。

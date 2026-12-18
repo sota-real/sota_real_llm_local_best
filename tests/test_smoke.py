@@ -4,9 +4,9 @@ import json
 
 from sota_real_llm_local_best import __version__
 from sota_real_llm_local_best.cli.main import main
-from sota_real_llm_local_best.methods import MODELS
-from sota_real_llm_local_best.paths import data_dir, docs_dir, outputs_dir, qa_set_path, repo_root
+from sota_real_llm_local_best.paths import data_dir, docs_dir, methods_dir, qa_set_path, repo_root, shared_outputs_dir
 from sota_real_llm_local_best.qa import judge
+from sota_real_llm_local_best.registry import list_specs
 from sota_real_llm_local_best.summary import collect_metrics
 from sota_real_llm_local_best.types import MethodResult
 
@@ -20,13 +20,15 @@ def test_paths_point_into_repo():
     assert (root / "README.md").is_file()
     assert data_dir().is_dir()
     assert docs_dir().is_dir()
-    assert outputs_dir().is_dir()
+    assert methods_dir().is_dir()
+    assert shared_outputs_dir().is_dir()
     assert qa_set_path().is_file()
 
 
 def test_method_specs_are_distinct():
-    names = [spec.name for spec in MODELS]
-    ports = [spec.port for spec in MODELS]
+    specs = list_specs()
+    names = [spec.name for spec in specs]
+    ports = [spec.port for spec in specs]
     assert len(set(names)) == len(names)
     assert len(set(ports)) == len(ports)
 
@@ -48,8 +50,23 @@ def test_judge_number_and_contains():
 
 def test_collect_metrics(tmp_path):
     method = tmp_path / "demo"
-    method.mkdir()
-    (method / "metrics.json").write_text(json.dumps({"qa72": {"metrics": {"n_questions": 72}}}), encoding="utf-8")
+    (method / "results").mkdir(parents=True)
+    (method / "method.json").write_text(
+        json.dumps(
+            {
+                "name": "demo",
+                "display_name": "Demo",
+                "stage": "main",
+                "status": "leaderboard",
+                "license": "Apache-2.0",
+            }
+        ),
+        encoding="utf-8",
+    )
+    (method / "adapter.py").write_text('NAME = "demo"\n', encoding="utf-8")
+    (method / "results" / "metrics.json").write_text(
+        json.dumps({"qa72": {"metrics": {"n_questions": 72}}}), encoding="utf-8"
+    )
     summary = collect_metrics(tmp_path)
     assert summary["methods"]["demo"]["qa72"]["metrics"]["n_questions"] == 72
 

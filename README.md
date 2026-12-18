@@ -70,8 +70,8 @@
 
 | 方案 | 部署卡 | 端口 | 权重 | KV 池 | 上下文上限 | 报告 |
 |---|---|---|---|---|---|---|
-| `qwen3_8_27b_fp8`（Qwen3.8-27B-FP8） | 卡1 | 10005 | 29.11 GiB | 1.54M tokens | 262144 | [docs/methods/qwen3_8_27b_fp8/](docs/methods/qwen3_8_27b_fp8/README.md) |
-| `qwen4_35b_a3b_fp8`（Qwen4-35B-A3B-FP8） | 卡3 | 10006 | 39.0 GiB | 3.81M tokens | 1048576 | [docs/methods/qwen4_35b_a3b_fp8/](docs/methods/qwen4_35b_a3b_fp8/README.md) |
+| `qwen3_8_27b_fp8`（Qwen3.8-27B-FP8） | 卡1 | 10005 | 29.11 GiB | 1.54M tokens | 262144 | [methods/qwen3_8_27b_fp8/](methods/qwen3_8_27b_fp8/README.md) |
+| `qwen4_35b_a3b_fp8`（Qwen4-35B-A3B-FP8） | 卡3 | 10006 | 39.0 GiB | 3.81M tokens | 1048576 | [methods/qwen4_35b_a3b_fp8/](methods/qwen4_35b_a3b_fp8/README.md) |
 
 - 两者都是 FP8 量化、KV FP8、`max-num-seqs 16`；Qwen4 是 MoE（35B 总参 / 3B 激活）+ 20B ngram 嵌入（CPU）+ 1 层 MTP，
   Qwen3.8 是 dense 27B + MTP。
@@ -115,7 +115,7 @@ uv run sota-real-llm-local-best run all
 #    分步执行时
 uv run sota-real-llm-local-best run quality   # → docs/metrics/raw/quality.json
 uv run sota-real-llm-local-best run perf      # → docs/metrics/raw/perf.json
-uv run sota-real-llm-local-best report        # → outputs/*/metrics.json + summary.json + REPORT.md
+uv run sota-real-llm-local-best report        # → methods/*/outputs/metrics.json + results 归档 + summary.json + REPORT.md
 
 # 4) 自检（不改数字，只查结构与链接）
 PYTHONPATH=src uv run pytest tests -q
@@ -131,22 +131,21 @@ sota_real_llm_local_best/
 ├── README.md                 # 本页：汇总报告（结论 / 榜单 / 带图对比 / 复现）
 ├── REPORT.md                 # 自动生成的完整数据表（逐题明细、全并发档）
 ├── AGENTS.md                 # AI 接手手册：铁律 / 目录契约 / 接入流程 / 评测契约
+├── methods/<name>/           # 每个方案一个自包含文件夹：method.json + adapter.py + README.md + paper/ + results/ + data/ + outputs/ + weights/
 ├── docs/
 │   ├── overview.md           # 项目概况
 │   ├── io_contract.md        # 输入 / 输出 / 指标字段契约
-│   ├── methods/<name>/       # 每个方案一个文件夹：README + paper/ + results/ + data/
-│   ├── appendix/             # 落选 / 未实测
+│   ├── appendix/             # 落选 / 未实测方案说明（方案本体仍在 methods/<name>/）
 │   ├── upstream/             # 上游资料与许可
 │   ├── figures/              # 共享图 + INDEX.md
 │   ├── metrics/raw/          # 原始运行结果 + summary.json（证据）
 │   └── papers/               # 背景论文
 ├── data/raw/                 # 题库 + SOURCES.json（sha256 / 许可）
 ├── data/processed/           # 统一格式 + MANIFEST.json（由脚本生成）
-├── src/sota_real_llm_local_best/
-│   ├── paths.py  types.py  metrics/  methods/  common.py  qa.py  perf.py  summary.py  report.py  cli/
+├── src/sota_real_llm_local_best/  # 公共代码：paths / registry / types / metrics / common / qa / perf / summary / report / cli
 ├── scripts/                  # fetch_data / build_dataset / make_figures
 ├── tests/
-├── outputs/  weights/        # 运行产物 / 权重（不入库）
+└── outputs/  weights/        # 跨方案共享缓存 / 共享权重根（不入库）
 ```
 
 ---
@@ -168,3 +167,4 @@ sota_real_llm_local_best/
 |---|---|
 | 2026-12-15 | 首次实测（2 模型 × 2 模式，72 题 + 5 档并发 + 2 档长上下文） |
 | 2026-12-15 | 项目按 `sota_real_template` 重组：README 汇总报告、AGENTS 手册、docs/methods 四件套、统一 MethodResult 与 CLI |
+| 2026-12-18 | 目录重构为 `methods/<name>/` 自包含方案目录（`method.json` + `adapter.py` + 文档 + 结果 + 产物），新增 `registry.py` 自动发现；历史数字与结论不变 |

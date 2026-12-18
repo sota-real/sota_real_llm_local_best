@@ -12,9 +12,9 @@
 | 并发 32（思考） | 1802.2 | 8.1 ms | 2.397 s |
 | 20k prefill | 25470（tok/s prefill） | — | 0.80 s |
 
-- 原始指标：`metrics.json`（由 `outputs/qwen4_35b_a3b_fp8/metrics.json` 归档）。
+- 原始指标：`metrics.json`（由 `methods/qwen4_35b_a3b_fp8/outputs/metrics.json` 归档）。
 - 计时口径：TTFT 含思考 token；TPOT = `(端到端 - TTFT) / (输出 tokens - 1)`；固定 256 输出 tokens。
-- 图见 [docs/figures](../../../figures/README.md)；跨方案对比见根 [README.md](../../../../README.md)。
+- 图见 [docs/figures](../../../docs/figures/README.md)；跨方案对比见根 [README.md](../../../README.md)。
 
 ## 失败样本
 

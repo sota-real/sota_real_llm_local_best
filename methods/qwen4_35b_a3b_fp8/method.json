@@ -1,0 +1,9 @@
+{
+  "name": "qwen4_35b_a3b_fp8",
+  "display_name": "Qwen4-35B-A3B-FP8",
+  "stage": "main",
+  "status": "leaderboard",
+  "license": "项目代码 Apache-2.0；模型权重许可待确认（见 paper/README.md）",
+  "paper": "paper/README.md",
+  "adapter": "adapter.py"
+}

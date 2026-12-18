@@ -2,8 +2,8 @@
 
 - 每个方案（模型）在两个数据集上各产出一条 ``MethodResult``：
   ``qa72``（问答效果）与 ``serving_load``（吞吐 / 延迟 / 长上下文）；
-- ``outputs/<method>/metrics.json`` 为运行产物（不入库）；
-- ``docs/methods/<method>/results/metrics.json`` 为归档证据（入库）；
+- ``methods/<method>/outputs/metrics.json`` 为运行产物（不入库）；
+- ``methods/<method>/results/metrics.json`` 为归档证据（入库）；
 - ``docs/metrics/raw/summary.json`` 为跨方案汇总。
 """
 
@@ -13,8 +13,9 @@ import json
 from pathlib import Path
 
 from . import __version__
-from .methods import MODULES
-from .paths import methods_dir, metrics_dir, outputs_dir
+from .paths import method_outputs_dir, method_results_dir, metrics_dir
+from .registry import collect_metrics as _collect_metrics
+from .registry import get_spec, list_methods
 from .types import MethodResult
 
 DATASET_QA = "qa72"
@@ -45,8 +46,8 @@ def _long_context_row(perf: dict, model: str, target_tokens: int) -> dict:
 def build_results(quality: list[dict], perf: dict) -> list[MethodResult]:
     """两条原始结果 → 每个方案两条 ``MethodResult``。"""
     results: list[MethodResult] = []
-    for module in MODULES:
-        spec = module.SPEC
+    for info in list_methods():
+        spec = get_spec(info.name)
         q_off = _quality_row(quality, spec.name, "非思考")
         q_on = _quality_row(quality, spec.name, "思考")
         t1 = _throughput_row(perf, spec.name, "非思考", 1)
@@ -55,7 +56,7 @@ def build_results(quality: list[dict], perf: dict) -> list[MethodResult]:
 
         results.append(
             MethodResult(
-                method=module.NAME,
+                method=info.name,
                 dataset=DATASET_QA,
                 metrics={
                     "accuracy_non_thinking": round(q_off["accuracy"], 4),
@@ -73,7 +74,7 @@ def build_results(quality: list[dict], perf: dict) -> list[MethodResult]:
         )
         results.append(
             MethodResult(
-                method=module.NAME,
+                method=info.name,
                 dataset=DATASET_PERF,
                 metrics={
                     "output_tokens_per_s_conc1": t1["output_tokens_per_s"],
@@ -101,29 +102,22 @@ def _write_json(path: Path, payload: object) -> Path:
 
 
 def write_results(results: list[MethodResult]) -> list[Path]:
-    """按方案归档：outputs/<method>/metrics.json + docs/methods/<method>/results/metrics.json。"""
+    """按方案归档：methods/<method>/outputs/metrics.json + methods/<method>/results/metrics.json。"""
     grouped: dict[str, dict[str, dict]] = {}
     for result in results:
         grouped.setdefault(result.method, {})[result.dataset] = result.to_dict()
 
     written: list[Path] = []
     for method, payload in grouped.items():
-        written.append(_write_json(outputs_dir() / method / "metrics.json", payload))
-        written.append(_write_json(methods_dir() / method / "results" / "metrics.json", payload))
+        written.append(_write_json(method_outputs_dir(method) / "metrics.json", payload))
+        written.append(_write_json(method_results_dir(method) / "metrics.json", payload))
     return written
 
 
-def collect_metrics(outputs: Path | None = None) -> dict:
-    """汇总 outputs/<method>/metrics.json；缺失的文件跳过。"""
-    root = outputs or outputs_dir()
-    methods: dict[str, object] = {}
-    if root.is_dir():
-        for child in sorted(root.iterdir()):
-            metrics_file = child / "metrics.json"
-            if child.is_dir() and metrics_file.is_file():
-                methods[child.name] = json.loads(metrics_file.read_text(encoding="utf-8"))
-    return {"version": __version__, "methods": methods}
+def collect_metrics(methods_root: Path | None = None) -> dict:
+    """汇总 methods/<method>/results/metrics.json；缺失的文件跳过。"""
+    return {"version": __version__, "methods": _collect_metrics(methods_root)}
 
 
-def write_summary(outputs: Path | None = None) -> Path:
-    return _write_json(metrics_dir() / "summary.json", collect_metrics(outputs))
+def write_summary(methods_root: Path | None = None) -> Path:
+    return _write_json(metrics_dir() / "summary.json", collect_metrics(methods_root))

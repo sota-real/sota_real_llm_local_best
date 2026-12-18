@@ -102,9 +102,11 @@ dmypy.json
 .DS_Store
 
 # ===== 本项目特定 =====
-# 运行产物与权重（证据请归档到 docs/）
+# 运行产物与权重（证据请归档到 methods/<name>/results/）
 outputs/*
 !outputs/README.md
+methods/*/outputs/
+methods/*/weights/
 weights/*
 !weights/README.md
 third_party/

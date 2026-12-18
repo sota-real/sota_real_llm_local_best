@@ -2,8 +2,8 @@
 
 - ``info``：打印仓库路径、题库位置与方案（模型 × 端口）清单；
 - ``run quality|perf|all``：跑评测，原始结果写 ``docs/metrics/raw/*.json``；``all`` 会顺带汇总并渲染报告；
-- ``report``：用已有的原始结果重算 ``outputs/*/metrics.json``、
-  ``docs/methods/<method>/results/metrics.json``、``docs/metrics/raw/summary.json`` 与根 ``REPORT.md``。
+- ``report``：用已有的原始结果重算 ``methods/*/outputs/metrics.json``、
+  ``methods/<method>/results/metrics.json``、``docs/metrics/raw/summary.json`` 与根 ``REPORT.md``。
 """
 
 from __future__ import annotations
@@ -14,10 +14,10 @@ import json
 from pathlib import Path
 
 from .. import __version__
-from ..methods import MODELS
-from ..paths import docs_dir, metrics_dir, outputs_dir, qa_set_path, repo_root, weights_dir
+from ..paths import docs_dir, methods_dir, metrics_dir, qa_set_path, repo_root, shared_outputs_dir, weights_dir
 from ..perf import run_perf
 from ..qa import run_quality
+from ..registry import list_specs
 from ..report import build_report
 from ..summary import build_results, write_results, write_summary
 
@@ -43,9 +43,10 @@ def cmd_info(_: argparse.Namespace) -> int:
     print(f"repo   : {repo_root()}")
     print(f"qa set : {qa_set_path()}")
     print(f"docs   : {docs_dir()}")
-    print(f"outputs: {outputs_dir()}")
+    print(f"methods: {methods_dir()}")
+    print(f"outputs: {shared_outputs_dir()}")
     print(f"weights: {weights_dir()}")
-    for spec in MODELS:
+    for spec in list_specs():
         print(f"method : {spec.name} -> http://127.0.0.1:{spec.port}/v1 ({spec.gpu})")
     return 0
 

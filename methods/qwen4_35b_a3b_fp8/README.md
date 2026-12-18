@@ -10,7 +10,7 @@
 | 权重 | 39.0 GiB |
 | KV 池 / 上下文 | 3,806,474 tokens / `max-model-len` 1048576 |
 | 输入 / 输出 | 单轮文本 prompt → 流式文本（思考模式另有 reasoning 内容） |
-| 适配器 | [`src/sota_real_llm_local_best/methods/qwen4_35b_a3b_fp8.py`](../../../src/sota_real_llm_local_best/methods/qwen4_35b_a3b_fp8.py) |
+| 适配器 | [`adapter.py`](adapter.py)（`SPEC`：部署参数） |
 
 ## 方法（部署要点）
 
@@ -47,9 +47,9 @@ MoE 每 token 只激活约 3B 参数，所以单卡 39.0 GiB 权重下仍能保�
 | ~8k | 5134 | 0.26 s | 19433 tok/s | 0.52 s |
 | ~32k | 20297 | 0.80 s | 25470 tok/s | 1.03 s |
 
-- 原始指标：`results/metrics.json`（由 `outputs/qwen4_35b_a3b_fp8/metrics.json` 归档）。
+- 原始指标：`results/metrics.json`（由 `methods/qwen4_35b_a3b_fp8/outputs/metrics.json` 归档）。
 - 原始结果：`docs/metrics/raw/quality.json`、`docs/metrics/raw/perf.json`。
-- 图：[docs/figures/quality.png](../../figures/quality.png)、[throughput.png](../../figures/throughput.png)、[ttft.png](../../figures/ttft.png)。
+- 图：[docs/figures/quality.png](../../docs/figures/quality.png)、[throughput.png](../../docs/figures/throughput.png)、[ttft.png](../../docs/figures/ttft.png)。
 
 ## 优点 / 局限
 

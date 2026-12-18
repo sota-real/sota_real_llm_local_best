@@ -10,7 +10,7 @@
 | 权重 | 29.11 GiB |
 | KV 池 / 上下文 | 1,539,180 tokens / `max-model-len` 262144 |
 | 输入 / 输出 | 单轮文本 prompt → 流式文本（思考模式另有 reasoning 内容） |
-| 适配器 | [`src/sota_real_llm_local_best/methods/qwen3_8_27b_fp8.py`](../../../src/sota_real_llm_local_best/methods/qwen3_8_27b_fp8.py) |
+| 适配器 | [`adapter.py`](adapter.py)（`SPEC`：部署参数） |
 
 ## 方法（部署要点）
 
@@ -46,9 +46,9 @@ dense 结构，没有 MoE 路由开销，权重 29.11 GiB 即可单卡放下；�
 | ~8k | 5129 | 0.58 s | 8817 tok/s | 0.92 s |
 | ~32k | 20288 | 2.31 s | 8771 tok/s | 2.65 s |
 
-- 原始指标：`results/metrics.json`（由 `outputs/qwen3_8_27b_fp8/metrics.json` 归档）。
+- 原始指标：`results/metrics.json`（由 `methods/qwen3_8_27b_fp8/outputs/metrics.json` 归档）。
 - 原始结果：`docs/metrics/raw/quality.json`、`docs/metrics/raw/perf.json`。
-- 图：[docs/figures/quality.png](../../figures/quality.png)、[throughput.png](../../figures/throughput.png)、[ttft.png](../../figures/ttft.png)。
+- 图：[docs/figures/quality.png](../../docs/figures/quality.png)、[throughput.png](../../docs/figures/throughput.png)、[ttft.png](../../docs/figures/ttft.png)。
 
 ## 优点 / 局限
 

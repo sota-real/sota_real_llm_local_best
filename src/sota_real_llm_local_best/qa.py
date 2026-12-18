@@ -7,8 +7,8 @@ from pathlib import Path
 
 from .common import MODES, ChatResult, chat, make_client
 from .metrics import mean
-from .methods import MODELS
 from .paths import qa_set_path
+from .registry import list_specs
 
 NUM_RE = re.compile(r"-?\d+(?:\.\d+)?")
 
@@ -97,7 +97,7 @@ async def run_one(spec, items: list[dict], thinking: bool) -> dict:
 async def run_quality(out_dir: Path) -> list[dict]:
     items = load_qa()
     results = []
-    for spec in MODELS:
+    for spec in list_specs():
         for label, thinking in MODES:
             print(f"[quality] {spec.name} / {label} ...", flush=True)
             results.append(await run_one(spec, items, thinking))

@@ -1,12 +1,12 @@
 """方案：Qwen3.8-27B-FP8（dense 27B，部署在卡1，端口 10005）。
 
-单方案报告见 ``docs/methods/qwen3_8_27b_fp8/README.md``；
+单方案报告见 ``methods/qwen3_8_27b_fp8/README.md``；
 部署参数取自服务日志（权重 / KV 池 / max-model-len），不是论文数字。
 """
 
 from __future__ import annotations
 
-from ..common import ModelSpec
+from sota_real_llm_local_best.common import ModelSpec
 
 NAME = "qwen3_8_27b_fp8"
 

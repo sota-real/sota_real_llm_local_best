@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .common import MODES, ChatResult, chat, make_client
 from .metrics import mean, pct
-from .methods import MODELS
+from .registry import list_specs
 
 PERF_PROMPT = (
     "你是企业知识库助手。请用中文、分点说明：为什么在生产环境用 vLLM 部署大模型"
@@ -117,7 +117,7 @@ async def _long_context(spec, target_tokens: int) -> dict:
 
 async def run_perf(out_dir: Path) -> dict:
     payload = {"throughput": [], "long_context": []}
-    for spec in MODELS:
+    for spec in list_specs():
         for label, thinking in MODES:
             for conc in CONCURRENCY_LEVELS:
                 row = await _level(spec, conc, REQUESTS_PER_LEVEL[conc], thinking)

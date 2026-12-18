@@ -11,7 +11,7 @@
 要回答的工程问题：**在同一台机器、同一套题库、同一套压测参数下，哪个模型 / 哪种部署是「当前时间点各维度最优」**，
 以及「思考模式值不值得开」——即效果提升多少、端到端成本增加多少。
 
-不绑定模型：新模型接进来只需加一个 `SPEC` 与一份 `docs/methods/<name>/`。
+不绑定模型：新模型接进来只需新增一个自包含方案目录 `methods/<name>/`（`adapter.py` 的 `SPEC` + 文档四件套）。
 
 ## 2 任务定义
 
@@ -58,8 +58,8 @@ data/raw/qa_set.jsonl (qa72)
    ├─► qa.py   ── 逐题流式调用 ──► 规则判分 ──► docs/metrics/raw/quality.json
    ├─► perf.py ── 并发梯度 + 长上下文 ──────► docs/metrics/raw/perf.json
    │
-   └─► summary.py ── 统一 MethodResult ──► outputs/<method>/metrics.json
-                                        └► docs/methods/<method>/results/metrics.json
+   └─► summary.py ── 统一 MethodResult ──► methods/<method>/outputs/metrics.json
+                                        └► methods/<method>/results/metrics.json
                                         └► docs/metrics/raw/summary.json
        report.py  ──► REPORT.md（完整数据表） + docs/figures/{quality,throughput,ttft}.png
 ```
@@ -71,20 +71,20 @@ data/raw/qa_set.jsonl (qa72)
 ```
 sota_real_llm_local_best/
 ├── README.md  REPORT.md  AGENTS.md  CITATION.cff  LICENSE
+├── methods/<name>/           # 每个方案一个自包含文件夹：method.json + adapter.py + README.md + paper/ + results/ + data/ + outputs/ + weights/
 ├── docs/
 │   ├── overview.md           # 本页
 │   ├── io_contract.md        # 输入 / 输出 / 指标契约
-│   ├── methods/<name>/       # README.md + paper/ + results/ + data/
-│   ├── appendix/             # 落选 / 未实测
+│   ├── appendix/             # 落选 / 未实测方案说明（方案本体仍在 methods/<name>/）
 │   ├── upstream/             # 上游模型卡与许可
 │   ├── figures/              # 三张共享图 + INDEX.md
 │   ├── metrics/raw/          # quality.json / perf.json / summary.json
 │   └── papers/               # 背景论文
 ├── data/raw/  data/processed/
-├── src/sota_real_llm_local_best/
+├── src/sota_real_llm_local_best/  # 公共代码（registry / paths / types / qa / perf / summary / report / cli）
 ├── tests/
 ├── scripts/
-└── outputs/  weights/  third_party/   # 不入库
+└── outputs/  weights/  third_party/   # 共享缓存 / 权重 / 第三方源码（不入库）
 ```
 
 ## 7 复现
@@ -106,7 +106,7 @@ python scripts/make_figures.py
 | 当前哪个方案更好 | [../README.md](../README.md) |
 | 逐题明细 / 全并发档数据 | [../REPORT.md](../REPORT.md) |
 | 输入 / 输出 / 指标字段 | [io_contract.md](io_contract.md) |
-| 某个模型的做法、实测、局限 | [methods/](methods/) |
+| 某个模型的做法、实测、局限 | [../methods/](../methods/) |
 | 落选 / 未实测方案 | [appendix/](appendix/) |
 | 上游模型卡与许可 | [upstream/](upstream/) |
 | 怎么继续找更好的方案 | [../AGENTS.md](../AGENTS.md) |
@@ -114,5 +114,5 @@ python scripts/make_figures.py
 ## 9 许可
 
 - 代码：Apache-2.0（见 [../LICENSE](../LICENSE)）。
-- 模型权重：由模型提供方授权，本仓库不收录权重；商用前需自行确认许可（见 [upstream/](upstream/)）。
+- 模型权重：由模型提供方授权，本仓库不收录权重；商用前需自行确认许可（见 [upstream/](upstream/) 与各方案 `methods/<name>/paper/`）。
 - 题库：本项目自建，可自由改写与再分发。

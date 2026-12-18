@@ -4,8 +4,8 @@ from datetime import datetime
 from pathlib import Path
 
 from .metrics import ratio as _ratio
-from .methods import MODELS
 from .paths import figures_dir, report_path
+from .registry import list_specs
 
 
 def _md_table(header: list[str], rows: list[list[str]]) -> str:
@@ -109,7 +109,8 @@ def build_report(quality: list[dict], perf: dict) -> Path:
     """渲染 REPORT.md（完整数据表）并把图表写到 docs/figures/。"""
     charts = _charts(figures_dir(), quality, perf)
     q = {_key(x["model"], x["mode"]): x for x in quality}
-    m0, m1 = MODELS[0].name, MODELS[1].name
+    models = list_specs()
+    m0, m1 = models[0].name, models[1].name
     n_questions = quality[0]["n"]
 
     def thr(model: str, mode: str) -> list[dict]:
@@ -129,7 +130,7 @@ def build_report(quality: list[dict], perf: dict) -> Path:
                 f"{m.ctx_len}",
                 m.note,
             ]
-            for m in MODELS
+            for m in models
         ],
     )
 
@@ -333,7 +334,7 @@ def build_report(quality: list[dict], perf: dict) -> Path:
    思考模式下 TPOT {t11[-1]["tpot_ms"]}ms / {t01[-1]["tpot_ms"]}ms。
 4. **长上下文**：20k prompt prefill {m1} {lc1[-1]["prefill_tokens_per_s"]} tok/s，
    {m0} {lc0[-1]["prefill_tokens_per_s"]} tok/s（{_ratio(lc1[-1]["prefill_tokens_per_s"], lc0[-1]["prefill_tokens_per_s"])}）；
-   上下文上限 {MODELS[1].ctx_len} vs {MODELS[0].ctx_len} tokens，KV 池 {MODELS[1].kv_tokens/1e6:.2f}M vs {MODELS[0].kv_tokens/1e6:.2f}M。
+   上下文上限 {models[1].ctx_len} vs {models[0].ctx_len} tokens，KV 池 {models[1].kv_tokens/1e6:.2f}M vs {models[0].kv_tokens/1e6:.2f}M。
 5. **问答效果**：非思考 {q10['accuracy']*100:.1f}% vs {q00['accuracy']*100:.1f}%，
    思考 {q11['accuracy']*100:.1f}% vs {q01['accuracy']*100:.1f}%；
    思考模式对 {m1} 的增益 {(q11['accuracy'] - q10['accuracy'])*100:+.1f} pt、对 {m0} {(q01['accuracy'] - q00['accuracy'])*100:+.1f} pt。

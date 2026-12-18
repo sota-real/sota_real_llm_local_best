@@ -1,6 +1,6 @@
 """评测公共层：服务描述 + 流式计时调用封装。
 
-各模型的部署参数不写在这里，写在 ``methods/<name>.py`` 的 ``SPEC`` 里。
+各模型的部署参数不写在这里，写在 ``methods/<name>/adapter.py`` 的 ``SPEC`` 里。
 """
 
 import time
